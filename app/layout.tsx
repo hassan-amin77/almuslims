@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   authors: [{ name: "AlMuslims Scholars & Research Team" }],
   generator: "Next.js",
   icons: {
-    icon: "/favicon.jpeg",
+    icon: "/favicon.png",
   },
   creator: "AlMuslims",
   publisher: "AlMuslims",
