@@ -42,7 +42,7 @@ const categoryDropdownItems = [
   {
     name: "Dua",
     desc: "Authentic supplications & daily Adhkar",
-    href: "/categories?category=duas",
+    href: "/categories?category=dua",
     icon: DuasIcon,
     bgClass: "bg-orange-50 text-orange-900 border-orange-100",
     primaryColor: "#9A3412",

@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
-import { articles } from "@/data/articles";
+import { redirect } from "next/navigation";
+import { articles, getArticleUrl } from "@/data/articles";
 import ArticleView from "@/components/modules/blog/ArticleView";
 import Link from "next/link";
 
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const title = article.metaTitle || article.title;
   const description = article.metaDescription || article.excerpt;
-  const canonicalUrl = `/${category}/${slug}`;
+  const canonicalUrl = `/${category}/${slug}/`;
 
   return {
     title,
@@ -51,6 +52,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function CategoryArticlePage({ params }: PageProps) {
   const { category, slug } = await params;
+
+  if (category.toLowerCase() === "duas") {
+    const legacyArticle = articles.find((a) => a.slug === slug || String(a.id) === String(slug));
+    if (legacyArticle) {
+      redirect(getArticleUrl(legacyArticle));
+    }
+  }
 
   const article =
     articles.find(

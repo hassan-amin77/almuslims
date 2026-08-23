@@ -43,7 +43,7 @@ export interface CategoryInfo {
   metaTitle?: string;
   metaDescription?: string;
   href: string;
-  iconType: "all" | "quran" | "hadith" | "seerah" | "aqeedah" | "fiqh" | "duas" | "names-of-allah" | "lifestyle" | "general";
+  iconType: "all" | "quran" | "hadith" | "seerah" | "aqeedah" | "fiqh" | "duas" | "dua" | "names-of-allah" | "lifestyle" | "general";
 }
 
 export const categoriesMeta: CategoryInfo[] = [
@@ -95,15 +95,15 @@ export const categoriesMeta: CategoryInfo[] = [
     iconType: "fiqh"
   },
   {
-    id: "duas",
-    name: "Duas",
-    slug: "duas",
+    id: "dua",
+    name: "Dua",
+    slug: "dua",
     count: 0,
     description: "Explore authentic Islamic Dua articles with Arabic text, transliteration, meanings, sources, benefits, and guidance for daily life, worship, protection, and more.",
     metaTitle: "Dua Articles – Authentic Islamic Duas, Meanings & Benefits",
     metaDescription: "Explore authentic Islamic Dua articles with Arabic text, transliteration, meanings, sources, benefits, and guidance for daily life, worship, protection, and more.",
-    href: "/categories?category=duas",
-    iconType: "duas"
+    href: "/categories?category=dua",
+    iconType: "dua"
   },
   {
     id: "names-of-allah",
@@ -138,7 +138,7 @@ export const popularTopics = [
   { name: "Tawheed", count: 0, categoryId: "aqeedah" },
   { name: "Prayer", count: 0, categoryId: "fiqh" },
   { name: "Tafsir", count: 0, categoryId: "quran" },
-  { name: "Adhkar", count: 0, categoryId: "duas" },
+  { name: "Adhkar", count: 0, categoryId: "dua" },
   { name: "Madinah", count: 0, categoryId: "seerah" },
   { name: "Asma-ul-Husna", count: 0, categoryId: "names-of-allah" },
   { name: "Family", count: 0, categoryId: "lifestyle" }
@@ -147,6 +147,7 @@ export const popularTopics = [
 export function getArticleCategoryPath(categoryOrId: string): string {
   const cat = (categoryOrId || '').toLowerCase().trim();
   if (cat === "quran" || cat === "holy-quran") return "quran";
+  if (cat === "duas" || cat === "dua") return "dua";
   return cat;
 }
 
@@ -157,7 +158,7 @@ export function getArticleUrl(article: Article): string {
 
 export const articles: Article[] = [
 
-  // ─── DUAS ───
+  // ─── DUA ───
 
   {
     id: "1",
@@ -165,8 +166,8 @@ export const articles: Article[] = [
     title: "Dua Meaning in Islam: What Dua Is, Why It Matters, and How to Make It",
     metaTitle: "Dua Meaning in Islam: Definition, Importance & How to Make Dua",
     metaDescription: "Learn the meaning of dua in Islam, why it is important, how to make dua correctly, Quranic teachings, examples of supplications, and answers to common questions.",
-    category: "Duas",
-    categoryId: "duas",
+    category: "Dua",
+    categoryId: "dua",
     excerpt: "Dua is one of the most meaningful acts of worship in Islam. It gives Muslims a direct connection with Allah, allowing them to seek guidance, forgiveness, mercy, protection, and blessings in every part of life. Whether a person is facing difficulties, making an important decision, or expressing gratitude, dua provides an opportunity to turn to Allah with sincerity and trust.",
     content: `
       <p>Dua is one of the most meaningful acts of worship in Islam. It gives Muslims a direct connection with Allah, allowing them to seek guidance, forgiveness, mercy, protection, and blessings in every part of life. Whether a person is facing difficulties, making an important decision, or expressing gratitude, dua provides an opportunity to turn to Allah with sincerity and trust.</p>
@@ -450,7 +451,7 @@ export const articles: Article[] = [
     ]
   },
 
-  // ─── DUAS ───
+  // ─── DUA ───
 
   {
     id: "2",
@@ -458,8 +459,8 @@ export const articles: Article[] = [
     title: "Dua for New Born Baby in Islam (Arabic, Transliteration & Meaning)",
     metaTitle: "Dua for New Born Baby in Islam (Arabic, Meaning & Protection)",
     metaDescription: "Read the authentic dua for a new born baby in Islam with Arabic, transliteration, meaning, protection duas, and Islamic practices after birth for parents.",
-    category: "Duas",
-    categoryId: "duas",
+    category: "Dua",
+    categoryId: "dua",
     excerpt: "Welcoming a new baby is one of the greatest blessings in Islam. Along with expressing happiness and gratitude, Muslims are encouraged to make dua for the newborn, asking Allah to bless the child with faith, good health, protection, and a righteous future. The Sunnah teaches several supplications that parents, family members, and friends can recite when a baby is born.",
     content: `
       <p>Welcoming a new baby is one of the greatest blessings in Islam. Along with expressing happiness and gratitude, Muslims are encouraged to make dua for the newborn, asking Allah to bless the child with faith, good health, protection, and a righteous future. The Sunnah teaches several supplications that parents, family members, and friends can recite when a baby is born.</p>

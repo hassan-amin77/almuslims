@@ -312,6 +312,7 @@ export function PremiumIslamicIcon({
       return <HadithIcon className={className} primaryColor={primaryColor} secondaryColor={secondaryColor} />;
     case "seerah":
       return <SeerahIcon className={className} primaryColor={primaryColor} secondaryColor={secondaryColor} />;
+    case "dua":
     case "duas":
     case "dua-collection":
       return <DuasIcon className={className} primaryColor={primaryColor} secondaryColor={secondaryColor} />;
