@@ -23,7 +23,9 @@ export const metadata: Metadata = {
   authors: [{ name: "AlMuslims Scholars & Research Team" }],
   generator: "Next.js",
   icons: {
-    icon: "/favicon.png",
+    icon: [
+      { url: "/favicon.png", sizes: "48x48", type: "image/png" },
+    ],
   },
   creator: "AlMuslims",
   publisher: "AlMuslims",
