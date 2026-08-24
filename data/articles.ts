@@ -406,7 +406,7 @@ export const articles: Article[] = [
       <p>By making dua regularly, Muslims nurture their faith, develop patience, and find comfort in Allah's mercy. No sincere dua is ever wasted, and every prayer brings a believer closer to their Creator. For this reason, dua remains an essential part of Islamic worship and a lifelong source of spiritual strength and peace.</p>
     `,
     author: "AlMuslims Editorial Team",
-    authorImg: "/favicon.jpeg",
+    authorImg: "/favicon.png",
     authorRole: "Islamic Knowledge Team",
     isVerified: true,
     date: "2026-08-17",
@@ -639,7 +639,7 @@ export const articles: Article[] = [
       <p>Making dua for a new born baby is one of the most beautiful ways to thank Allah for the gift of a child. Through sincere supplication, parents and loved ones ask Allah to bless the newborn with good health, strong faith, protection, and a righteous future. In this guide, we explored a <b><a href="/dua-collection/">collection of duas</a></b>, including the dua for a newborn baby, dua to congratulate parents on a new baby, dua for newborn protection, dua for baby health, dua for a baby boy, dua for a baby girl, and Quranic supplications for righteous offspring. Islam also encourages following Sunnah practices such as Tahneek, Aqeeqah, and choosing a good name. Most importantly, dua should continue throughout a child's life. By regularly praying for their children, parents place them under Allah's care and seek blessings, guidance, and success for them in this world and the Hereafter. Ameen.</p>
     `,
     author: "AlMuslims Editorial Team",
-    authorImg: "/favicon.jpeg",
+    authorImg: "/favicon.png",
     authorRole: "Islamic Knowledge Team",
     isVerified: true,
     date: "2026-08-17",
@@ -816,7 +816,7 @@ export const articles: Article[] = [
       <p>By reciting these verses regularly, especially before sleeping, Muslims can strengthen their connection with Allah, gain spiritual comfort, and benefit from the immense rewards mentioned in authentic hadith. Their message remains timeless: believe sincerely, obey Allah faithfully, seek His forgiveness constantly, and trust in His mercy through every stage of life.</p>
     `,
     author: "AlMuslims Editorial Team",
-    authorImg: "/favicon.jpeg",
+    authorImg: "/favicon.png",
     authorRole: "Islamic Knowledge Team",
     isVerified: true,
     date: "2026-08-17",
@@ -1152,7 +1152,7 @@ export const articles: Article[] = [
       </ol>
     `,
     author: "AlMuslims Editorial Team",
-    authorImg: "/favicon.jpeg",
+    authorImg: "/favicon.png",
     authorRole: "Islamic Knowledge Team",
     isVerified: true,
     date: "2026-08-17",
