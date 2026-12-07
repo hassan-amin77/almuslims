@@ -18,12 +18,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/terms-and-conditions/` },
   ];
 
-  const articleRoutes: MetadataRoute.Sitemap = articles.map((article) => {
-    const articlePath = getArticleUrl(article).replace(/\/$/, "");
-    return {
-      url: `${baseUrl}${articlePath}/`,
-    };
-  });
+  const articleRoutes: MetadataRoute.Sitemap = articles
+    .filter((article) => !article.noindex)
+    .map((article) => {
+      const articlePath = getArticleUrl(article).replace(/\/$/, "");
+      return {
+        url: `${baseUrl}${articlePath}/`,
+      };
+    });
 
   return [...staticRoutes, ...articleRoutes];
 }

@@ -9,6 +9,7 @@ import {
   AllCategoriesIcon,
   QuranIcon,
   DuasIcon,
+  WishesIcon,
   SeerahIcon,
   NamesOfAllahIcon,
   FiqhIcon,
@@ -46,6 +47,15 @@ const categoryDropdownItems = [
     icon: DuasIcon,
     bgClass: "bg-orange-50 text-orange-900 border-orange-100",
     primaryColor: "#9A3412",
+    secondaryColor: "#D48C46",
+  },
+  {
+    name: "Wishes",
+    desc: "Eid, Ramadan, Jummah & Islamic occasion wishes",
+    href: "/categories?category=wishes",
+    icon: WishesIcon,
+    bgClass: "bg-emerald-50 text-emerald-900 border-emerald-100",
+    primaryColor: "#065F46",
     secondaryColor: "#D48C46",
   },
 ];

@@ -29,6 +29,7 @@ export interface Article {
   color?: string;
   level: "Beginner" | "Intermediate" | "Advanced";
   isFeatured?: boolean;
+  noindex?: boolean;
   topics?: string[];
   tableOfContents?: TOCItem[];
   faqs?: FAQItem[];
@@ -43,7 +44,7 @@ export interface CategoryInfo {
   metaTitle?: string;
   metaDescription?: string;
   href: string;
-  iconType: "all" | "quran" | "hadith" | "seerah" | "aqeedah" | "fiqh" | "duas" | "dua" | "names-of-allah" | "lifestyle" | "general";
+  iconType: "all" | "quran" | "hadith" | "seerah" | "aqeedah" | "fiqh" | "duas" | "dua" | "names-of-allah" | "lifestyle" | "general" | "wishes";
 }
 
 export const categoriesMeta: CategoryInfo[] = [
@@ -131,6 +132,17 @@ export const categoriesMeta: CategoryInfo[] = [
     description: "Articles, reflections, stories and knowledge",
     href: "/categories?category=general",
     iconType: "general"
+  },
+  {
+    id: "wishes",
+    name: "Wishes",
+    slug: "wishes",
+    count: 0,
+    description: "Explore heartfelt Islamic wishes, Eid Mubarak messages, Jummah greetings, and Ramadan blessings to share with loved ones.",
+    metaTitle: "Islamic Wishes – Eid, Ramadan, Jummah & Special Occasion Greetings",
+    metaDescription: "Explore heartfelt Islamic wishes, Eid Mubarak messages, Jummah greetings, and Ramadan blessings to share with loved ones.",
+    href: "/categories?category=wishes",
+    iconType: "wishes"
   }
 ];
 
@@ -1290,6 +1302,170 @@ export const articles: Article[] = [
       {
         q: "How did the Quran influence Islamic civilization?",
         a: "Its influence extends to Arabic language standardization, the founding of early Islamic universities, Arabic literary style, the development of calligraphy as a major art form, mosque architecture, and the legal schools (madhahib) underlying Islamic jurisprudence."
+      }
+    ]
+  },
+
+  // ─── WISHES ───
+
+  {
+    id: "5",
+    slug: "life-lessons-of-surah-al-mulk",
+    title: "Surah Al-Mulk: 7 Powerful Life Lessons for Muslims Today",
+    metaTitle: "Surah Al-Mulk: 7 Powerful Life Lessons for Muslims Today",
+    metaDescription: "Discover 7 powerful life lessons from Surah Al-Mulk and learn how its Quranic teachings can strengthen your faith, improve your daily life, and prepare you for the Hereafter.",
+    category: "Wishes",
+    categoryId: "wishes",
+    image: "/blogs/Wishes/life-lessons-of-surah-al-mulk.jpg",
+    noindex: true,
+    excerpt: "For Muslims today, especially those balancing faith with busy lifestyles, family responsibilities, and modern-day challenges, the Quran offers timeless guidance that remains relevant in every generation. One beautiful example is Surah Al-Mulk, the 67th chapter of the Holy Quran.",
+    content: `
+      <p>Have you ever been so busy building your future that you forgot to think about your purpose in life? Between earning money, meeting deadlines, managing family responsibilities, and keeping up with the demands of modern society, it is easy to become disconnected from our spiritual responsibilities.</p>
+      <p>For Muslims today, especially those balancing faith with busy lifestyles, family responsibilities, and modern-day challenges, the Quran offers timeless guidance that remains relevant in every generation.</p>
+      <p>One beautiful example is <b><a href="/holy-quran/surah-al-mulk">Surah Al-Mulk</a></b>, the 67th chapter of the Holy Quran. Its 30 verses remind us that Allah owns everything, life is a test, human beings are accountable for their actions, and worldly blessings should never be taken for granted.</p>
+      <p>But what can we actually learn from this surah and apply to our everyday lives?</p>
+      <p>Let's explore seven powerful lessons that can change the way we think, behave, and connect with Allah.</p>
+
+      <h2 id="lesson-1-greater-purpose">1. Surah Al-Mulk Reminds Us That Life Has a Greater Purpose</h2>
+      <p>One of the most thought-provoking verses appears at the beginning of the surah.</p>
+      <p>Allah says:</p>
+      <blockquote>"He is the One Who created death and life to test which of you is best in deeds." (Quran 67:2)</blockquote>
+      <p>Notice that Allah does not say the purpose of life is to become the wealthiest, most famous, or most successful person. Instead, our lives are a test of our actions.</p>
+      <p>This is particularly important in a society where success is often measured through salaries, expensive homes, professional achievements, and social status.</p>
+      <p>There is nothing wrong with pursuing a successful career or providing a comfortable life for your family. However, these achievements should not make us forget our ultimate destination.</p>
+      <p><strong>A lesson to remember:</strong> Before asking how successful you are in this world, ask yourself whether your actions are pleasing to Allah.</p>
+
+      <h2 id="lesson-2-look-beyond">2. Surah Al-Mulk Teaches Us to Look Beyond What Our Eyes Can See</h2>
+      <p>Have you ever looked at a beautiful night sky and wondered how perfectly everything exists?</p>
+      <p>In verses 3–4, Allah invites us to observe the heavens and reflect on the perfection of His creation. He challenges humanity to look again and again, reminding us that we will find no flaw in His creation.</p>
+      <p>These verses teach us that faith should encourage reflection, not careless observation.</p>
+      <p>The universe, the stars, the changing seasons, and the natural world all remind us of Allah's greatness.</p>
+      <p>In our technology-driven lives, we spend hours looking at phone screens but sometimes forget to appreciate the world Allah has created.</p>
+      <p><strong>A lesson to remember:</strong> Take time to reflect on creation. The more you recognize Allah's greatness, the more your heart can grow in gratitude and humility.</p>
+
+      <h2 id="lesson-3-private-actions">3. Surah Al-Mulk Shows Why Your Private Actions Matter</h2>
+      <p>Imagine someone who appears religious in public but behaves very differently when nobody is watching.</p>
+      <p>Would that reflect true faith?</p>
+      <p>Surah Al-Mulk provides a powerful reminder in verse 12:</p>
+      <blockquote>"Indeed, those who fear their Lord without seeing Him will have forgiveness and a great reward."</blockquote>
+      <p>This verse highlights the importance of Taqwa, sincerity, and remembering Allah even when we are alone.</p>
+      <p>Today, social media makes it easy to focus on how others perceive us. We carefully choose what to share, what to hide, and how to present ourselves.</p>
+      <p>However, our relationship with Allah is not based on appearances. He knows our intentions, private struggles, and hidden actions.</p>
+      <p><strong>A lesson to remember:</strong> Work on becoming the same sincere Muslim in private that you try to appear in public.</p>
+
+      <h2 id="lesson-4-nothing-hidden">4. Surah Al-Mulk Reminds Us That Nothing Is Hidden from Allah</h2>
+      <p>Sometimes we carry worries that we cannot explain to anyone. We may hide our sadness, regret, fears, or personal struggles behind a smile.</p>
+      <p>Verses 13–14 remind us that Allah knows what is spoken openly and what remains hidden in our hearts.</p>
+      <p>This understanding should bring both accountability and comfort.</p>
+      <p>Accountability, because we cannot hide our intentions or wrongdoing from Allah.</p>
+      <p>Comfort, because even when nobody understands what we are going through, Allah knows our situation completely.</p>
+      <p>We should therefore make sincere dua, seek forgiveness, and regularly examine our intentions.</p>
+      <p><strong>A lesson to remember:</strong> You do not need to pretend before Allah. Turn to Him with honesty, humility, and sincerity.</p>
+
+      <h2 id="lesson-5-trust-allah-rizq">5. Surah Al-Mulk Teaches Us to Work Hard and Trust Allah for Rizq</h2>
+      <p>Financial pressure, rising living costs, unemployment, and family responsibilities are real challenges for many Muslims.</p>
+      <p>Surah Al-Mulk addresses this relationship between human effort and divine provision in verse 15.</p>
+      <p>Allah reminds us that He made the earth accessible for humanity and provided opportunities to benefit from it.</p>
+      <p>This verse encourages movement, effort, and seeking lawful provision. Islam does not teach us to remain inactive while waiting for success.</p>
+      <p>Whether you are studying, running a business, searching for employment, or supporting your family, make sincere efforts while placing your trust in Allah.</p>
+      <p><strong>A lesson to remember:</strong> Work with dedication, earn through halal means, and never forget that your provision ultimately comes from Allah.</p>
+
+      <h2 id="lesson-6-appreciate-blessings">6. Surah Al-Mulk Makes Us Appreciate Blessings We Often Ignore</h2>
+      <p>When was the last time you genuinely thanked Allah for having clean drinking water?</p>
+      <p>Most people do not think about water until it becomes unavailable. Yet it is one of the most essential blessings in our lives.</p>
+      <p>In verse 30, Allah asks us to consider what would happen if our water disappeared into the earth. Who could then provide flowing water?</p>
+      <p>This question challenges our sense of independence.</p>
+      <p>We may have money, technology, education, and professional achievements, but we cannot create the basic blessings that sustain our existence.</p>
+      <p>The verse teaches us to appreciate the things we often consider ordinary.</p>
+      <p><strong>A lesson to remember:</strong> Never allow familiarity to make you ungrateful. Thank Allah for the blessings you enjoy every single day.</p>
+
+      <h2 id="lesson-7-prepare-hereafter">7. Surah Al-Mulk Encourages Us to Prepare for the Hereafter</h2>
+      <p>One of the biggest mistakes a person can make is living as though this world will last forever.</p>
+      <p>Surah Al-Mulk repeatedly reminds us of the reality of accountability and the consequences of rejecting the truth.</p>
+      <p>Our time in this world is limited. Every day gives us another opportunity to pray, help someone, correct a mistake, seek forgiveness, and improve our character.</p>
+      <p>We should not wait until old age or a difficult moment to become closer to Allah.</p>
+      <p>Start with small but consistent actions: protect your Salah, read the <b><a href="/holy-quran">Holy Quran</a></b>, fulfil people's rights, give charity, and avoid wrongdoing.</p>
+      <p><strong>A lesson to remember:</strong> Do not just prepare for your next day, career, or holiday. Prepare for the life of the Hereafter.</p>
+
+      <h2 id="benefits-before-sleeping">Surah Al-Mulk Benefits: Why Do Muslims Recite It Before Sleeping?</h2>
+      <p>Beyond its powerful lessons, Surah Al-Mulk is widely known among Muslims for its virtues.</p>
+      <p>A narration in Jami' at-Tirmidhi (2891) describes a chapter of 30 verses that intercedes for its companion until he is forgiven. It is identified as Surah Al-Mulk.</p>
+      <p>Another narration from Jabir (RA), reported in Jami' at-Tirmidhi (3404), mentions that the Prophet Muhammad صلى الله عليه وسلم would not sleep until he had recited Surah As-Sajdah and Surah Al-Mulk.</p>
+
+      <h3 id="when-to-read">When to Read Surah Al-Mulk?</h3>
+      <p>Many Muslims make Surah Al-Mulk before sleeping part of their nightly routine. If you are unfamiliar with the Arabic text, you can use a Quran translation or surah mulk transliteration as a learning aid.</p>
+      <p>For beginners, listening to a reliable recitation, following the Arabic text, and learning a few verses daily can help with Surah Mulk memorization.</p>
+      <p>You can also find resources for Surah Mulk in English, Hindi, and Roman Urdu, including Hamariweb Surah Mulk and Dawateislami resources. These can help readers who want to understand the meaning, follow the pronunciation, or read Surah Mulk online.</p>
+      <p>Remember that transliteration is not a replacement for learning the correct Arabic pronunciation.</p>
+
+      <h2 id="final-thoughts">Final Thoughts: Bring the Lessons of Surah Al-Mulk Into Your Life</h2>
+      <p>Surah Al-Mulk is not simply a chapter to recite before going to bed. It is a reminder of who created us, why we are here, where our provision comes from, and where we will ultimately return.</p>
+      <p>Its message is especially important in a world where people are constantly chasing success, comfort, recognition, and material possessions.</p>
+      <p>Take time to understand its verses instead of rushing through the recitation. Reflect on their meanings and choose one lesson to practise each day.</p>
+      <p>May Allah grant us the ability to understand the Quran, act upon its teachings, and remain steadfast in our faith. Ameen.</p>
+    `,
+    author: "AlMuslims Editorial Team",
+    authorImg: "/favicon.png",
+    authorRole: "Islamic Knowledge Team",
+    isVerified: true,
+    date: "2026-12-08",
+    displayDate: "December 8, 2026",
+    readTime: "7 min read",
+    level: "Beginner",
+    isFeatured: false,
+    topics: ["Surah Al-Mulk", "Quran", "Life Lessons", "Hereafter"],
+    tableOfContents: [
+      { title: "1. Life Has a Greater Purpose", id: "lesson-1-greater-purpose" },
+      { title: "2. Look Beyond What Our Eyes Can See", id: "lesson-2-look-beyond" },
+      { title: "3. Why Your Private Actions Matter", id: "lesson-3-private-actions" },
+      { title: "4. Nothing Is Hidden from Allah", id: "lesson-4-nothing-hidden" },
+      { title: "5. Work Hard and Trust Allah for Rizq", id: "lesson-5-trust-allah-rizq" },
+      { title: "6. Appreciate Blessings We Often Ignore", id: "lesson-6-appreciate-blessings" },
+      { title: "7. Prepare for the Hereafter", id: "lesson-7-prepare-hereafter" },
+      { title: "Why Recite Surah Al-Mulk Before Sleeping?", id: "benefits-before-sleeping" },
+      { title: "When to Read Surah Al-Mulk?", id: "when-to-read" },
+      { title: "Final Thoughts", id: "final-thoughts" }
+    ],
+    faqs: [
+      {
+        q: "1. What is Surah Al-Mulk famous for?",
+        a: "Surah Al-Mulk is known for its virtues, including a Hadith describing its intercession for its companion."
+      },
+      {
+        q: "2. What are the benefits of reading Surah Al-Mulk daily?",
+        a: "Its recitation carries a special virtue, while reflecting on its verses strengthens awareness of Allah and the Hereafter."
+      },
+      {
+        q: "3. Should I read Surah Al-Mulk before sleeping?",
+        a: "Many Muslims recite it before sleeping, following the reported practice of Prophet Muhammad صلى الله عليه وسلم."
+      },
+      {
+        q: "4. How many verses are in Surah Al-Mulk?",
+        a: "Surah Al-Mulk contains 30 verses and is the 67th chapter of the Quran."
+      },
+      {
+        q: "5. Can I read Surah Al-Mulk in English?",
+        a: "Yes, you can read its English translation to understand its meaning, while Arabic remains the original Quranic text."
+      },
+      {
+        q: "6. Does Surah Al-Mulk protect from the punishment of the grave?",
+        a: "Hadith narrations discuss its virtue in relation to protection from the punishment of the grave."
+      },
+      {
+        q: "7. How long does it take to read Surah Al-Mulk?",
+        a: "Reading time varies with recitation speed, but many people can complete it in approximately 5–10 minutes."
+      },
+      {
+        q: "8. Can I listen to Surah Al-Mulk instead of reading it?",
+        a: "Yes, listening to its recitation is rewarding, but listening and personally reciting are two different acts of worship."
+      },
+      {
+        q: "9. How can I memorize Surah Al-Mulk easily?",
+        a: "Memorize a few verses daily, listen to repeated recitations, and revise regularly."
+      },
+      {
+        q: "10. What is the main lesson of Surah Al-Mulk?",
+        a: "It reminds us that Allah controls everything, life is a test, and everyone will return to Him."
       }
     ]
   }

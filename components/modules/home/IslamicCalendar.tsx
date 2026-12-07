@@ -4,6 +4,110 @@ import { format, isAfter, differenceInDays, isSameDay, startOfDay } from "date-f
 import { TbMoon, TbBuildingMosque, TbChevronLeft, TbChevronRight } from "react-icons/tb";
 import eventsData from "@/data/islamic-events.json";
 
+const HIJRI_MONTHS = [
+  "Muharram",
+  "Safar",
+  "Rabi al-Awwal",
+  "Rabi al-Thani",
+  "Jumada al-Ula",
+  "Jumada al-Akhirah",
+  "Rajab",
+  "Sha'ban",
+  "Ramadan",
+  "Shawwal",
+  "Dhul Qa'dah",
+  "Dhul Hijjah",
+];
+
+function getHijriFormatter(): Intl.DateTimeFormat | null {
+  for (const locale of [
+    "en-u-ca-islamic-umalqura-nu-latn",
+    "en-u-ca-islamic-nu-latn",
+  ]) {
+    try {
+      const fmt = new Intl.DateTimeFormat(locale, {
+        day: "numeric",
+        month: "numeric",
+        year: "numeric",
+      });
+      if (fmt.resolvedOptions().calendar.startsWith("islamic")) {
+        return fmt;
+      }
+    } catch {
+      // Try next supported calendar locale
+    }
+  }
+  return null;
+}
+
+function getLocalHijriDate(date: Date): { day: string; month: string; year: string } | null {
+  const fmt = getHijriFormatter();
+  if (!fmt) return null;
+  const parts = fmt.formatToParts(
+    new Date(date.getFullYear(), date.getMonth(), date.getDate(), 12)
+  );
+  const monthNum = Number(parts.find((p) => p.type === "month")?.value);
+  const day = parts.find((p) => p.type === "day")?.value;
+  const year = parts.find((p) => p.type === "year")?.value;
+  if (!monthNum || !day || !year) return null;
+  return {
+    day,
+    month: HIJRI_MONTHS[monthNum - 1] ?? "",
+    year,
+  };
+}
+
+function parseLocalIsoDate(dateStr: string): Date {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  return startOfDay(new Date(y, m - 1, d));
+}
+
+function resolveUpcomingEvents(today: Date) {
+  const fmt = getHijriFormatter();
+  const hijriLookup = new Map<string, { parsedDate: Date; hijriYear: string }>();
+
+  // Map each Hijri (month-day) within the next ~13 months to its earliest upcoming Gregorian date
+  if (fmt) {
+    for (let offset = 0; offset <= 385; offset++) {
+      const candidate = new Date(
+        today.getFullYear(),
+        today.getMonth(),
+        today.getDate() + offset,
+        12
+      );
+      const parts = fmt.formatToParts(candidate);
+      const month = Number(parts.find((p) => p.type === "month")?.value);
+      const day = Number(parts.find((p) => p.type === "day")?.value);
+      const year = parts.find((p) => p.type === "year")?.value;
+      if (!month || !day || !year) continue;
+      const key = `${month}-${day}`;
+      if (!hijriLookup.has(key)) {
+        hijriLookup.set(key, {
+          parsedDate: startOfDay(candidate),
+          hijriYear: year,
+        });
+      }
+    }
+  }
+
+  return eventsData
+    .map((event) => {
+      const resolved = hijriLookup.get(`${event.hijriMonth}-${event.hijriDay}`);
+      const parsedDate = resolved ? resolved.parsedDate : parseLocalIsoDate(event.date);
+      const hijriDate = resolved
+        ? `${event.hijriDate} ${resolved.hijriYear}`
+        : event.hijriDate;
+
+      return {
+        ...event,
+        hijriDate,
+        parsedDate,
+      };
+    })
+    .filter((e) => isAfter(e.parsedDate, today) || isSameDay(e.parsedDate, today))
+    .sort((a, b) => a.parsedDate.getTime() - b.parsedDate.getTime());
+}
+
 export default function IslamicCalendar() {
   const [hijriDate, setHijriDate] = useState<{ day: string, month: string, year: string } | null>(null);
   const [today, setToday] = useState<Date | null>(null);
@@ -14,8 +118,11 @@ export default function IslamicCalendar() {
     const now = startOfDay(new Date());
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setToday(now);
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     setCurrentDate(new Date());
+    const localHijri = getLocalHijriDate(now);
+    if (localHijri) {
+      setHijriDate(localHijri);
+    }
   }, []);
 
   useEffect(() => {
@@ -70,14 +177,7 @@ export default function IslamicCalendar() {
   const handleNextMonth = () => setCurrentDate(new Date(currentYear, currentMonth, 1));
 
   // --- Col 2: Upcoming Events Filtering ---
-  const upcomingEvents = eventsData
-    .map(e => ({
-      ...e,
-      parsedDate: startOfDay(new Date(e.date))
-    }))
-    .filter(e => isAfter(e.parsedDate, today) || isSameDay(e.parsedDate, today))
-    .sort((a, b) => a.parsedDate.getTime() - b.parsedDate.getTime())
-    .slice(0, 2);
+  const upcomingEvents = resolveUpcomingEvents(today).slice(0, 2);
 
   // --- Col 3: Countdown Calculation ---
   const nextEvent = upcomingEvents.length > 0 ? upcomingEvents[0] : null;
@@ -242,7 +342,7 @@ export default function IslamicCalendar() {
                   {daysLeft}
                 </div>
                 <p className="text-[10px] font-bold text-[#D48C46] tracking-[0.2em] uppercase">
-                  {daysLeft === 1 ? "Day Left" : "Days Left"}
+                  {daysLeft === 0 ? "Today" : daysLeft === 1 ? "Day Left" : "Days Left"}
                 </p>
               </div>
             ) : (

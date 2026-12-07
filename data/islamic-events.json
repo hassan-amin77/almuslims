@@ -1,30 +1,164 @@
 [
   {
-    "name": "Martyrdom of Hazrat Usman (RA)",
-    "date": "2026-06-04",
-    "hijriDate": "18 Dhul Hijjah 1447",
-    "description": "Observing the martyrdom of the third Caliph of Islam, Hazrat Usman ibn Affan (RA).",
-    "icon": "mosque"
-  },
-  {
     "name": "Islamic New Year",
-    "date": "2026-06-16",
-    "hijriDate": "1 Muharram 1448",
-    "description": "Beginning of the new Hijri year (1448 AH). A time for reflection and renewal of faith.",
+    "hijriMonth": 1,
+    "hijriDay": 1,
+    "hijriDate": "1 Muharram",
+    "date": "2027-06-06",
+    "description": "Beginning of the new Hijri year. A time for reflection and renewal of faith.",
     "icon": "moon"
   },
   {
+    "name": "Martyrdom of Hazrat Umar (RA)",
+    "hijriMonth": 1,
+    "hijriDay": 1,
+    "hijriDate": "1 Muharram",
+    "date": "2027-06-06",
+    "description": "Remembering the martyrdom of the second Caliph of Islam, Hazrat Umar ibn al-Khattab (RA).",
+    "icon": "mosque"
+  },
+  {
     "name": "Day of Ashura",
-    "date": "2026-06-25",
-    "hijriDate": "10 Muharram 1448",
-    "description": "Fasting on the day of Ashura expiates the sins of the past year.",
+    "hijriMonth": 1,
+    "hijriDay": 10,
+    "hijriDate": "10 Muharram",
+    "date": "2027-06-15",
+    "description": "Fasting on the day of Ashura expiates the sins of the past year, honoring the sacrifice of Imam Hussain (RA).",
     "icon": "mosque"
   },
   {
     "name": "Eid Milad-un-Nabi",
-    "date": "2026-08-25",
-    "hijriDate": "12 Rabi al-Awwal 1448",
+    "hijriMonth": 3,
+    "hijriDay": 12,
+    "hijriDate": "12 Rabi al-Awwal",
+    "date": "2027-08-14",
     "description": "Observance of the birth of the Prophet Muhammad (PBUH).",
     "icon": "moon"
+  },
+  {
+    "name": "Passing of Hazrat Abu Bakr (RA)",
+    "hijriMonth": 6,
+    "hijriDay": 22,
+    "hijriDate": "22 Jumada al-Akhirah",
+    "date": "2027-11-21",
+    "description": "Remembering the passing of the first Caliph of Islam, Hazrat Abu Bakr al-Siddiq (RA).",
+    "icon": "mosque"
+  },
+  {
+    "name": "Start of Rajab",
+    "hijriMonth": 7,
+    "hijriDay": 1,
+    "hijriDate": "1 Rajab",
+    "date": "2026-12-10",
+    "description": "Beginning of the sacred month of Rajab, a time for increased worship, charity, and spiritual preparation.",
+    "icon": "moon"
+  },
+  {
+    "name": "Birth of Hazrat Ali (RA)",
+    "hijriMonth": 7,
+    "hijriDay": 13,
+    "hijriDate": "13 Rajab",
+    "date": "2026-12-22",
+    "description": "Celebrating the birth of the fourth Caliph of Islam, Hazrat Ali ibn Abi Talib (RA).",
+    "icon": "mosque"
+  },
+  {
+    "name": "Passing of Hazrat Ameer-e-Muawiyah (RA)",
+    "hijriMonth": 7,
+    "hijriDay": 22,
+    "hijriDate": "22 Rajab",
+    "date": "2026-12-31",
+    "description": "Remembering the Companion of the Prophet (PBUH) and scribe of revelation, Hazrat Ameer-e-Muawiyah (RA).",
+    "icon": "mosque"
+  },
+  {
+    "name": "Shab-e-Miraj (Isra and Mi'raj)",
+    "hijriMonth": 7,
+    "hijriDay": 27,
+    "hijriDate": "27 Rajab",
+    "date": "2027-01-05",
+    "description": "Commemorating the miraculous Night Journey and Ascension of the Prophet Muhammad (PBUH).",
+    "icon": "moon"
+  },
+  {
+    "name": "Shab-e-Barat",
+    "hijriMonth": 8,
+    "hijriDay": 15,
+    "hijriDate": "15 Sha'ban",
+    "date": "2027-01-23",
+    "description": "The Night of Forgiveness in mid-Sha'ban, dedicated to prayer, repentance, and seeking Allah's mercy.",
+    "icon": "moon"
+  },
+  {
+    "name": "Start of Ramadan",
+    "hijriMonth": 9,
+    "hijriDay": 1,
+    "hijriDate": "1 Ramadan",
+    "date": "2027-02-08",
+    "description": "Beginning of the blessed month of fasting, Quran recitation, and spiritual devotion.",
+    "icon": "moon"
+  },
+  {
+    "name": "Day of Badr (Ghazwa-e-Badr)",
+    "hijriMonth": 9,
+    "hijriDay": 17,
+    "hijriDate": "17 Ramadan",
+    "date": "2027-02-24",
+    "description": "Commemorating the decisive Battle of Badr, a turning point in early Islamic history.",
+    "icon": "mosque"
+  },
+  {
+    "name": "Martyrdom of Hazrat Ali (RA)",
+    "hijriMonth": 9,
+    "hijriDay": 21,
+    "hijriDate": "21 Ramadan",
+    "date": "2027-02-28",
+    "description": "Remembering the martyrdom of the fourth Caliph of Islam, Hazrat Ali ibn Abi Talib (RA).",
+    "icon": "mosque"
+  },
+  {
+    "name": "Laylat al-Qadr (Night of Power)",
+    "hijriMonth": 9,
+    "hijriDay": 27,
+    "hijriDate": "27 Ramadan",
+    "date": "2027-03-06",
+    "description": "Observed on the 27th night of Ramadan — a night better than a thousand months of worship.",
+    "icon": "moon"
+  },
+  {
+    "name": "Eid al-Fitr",
+    "hijriMonth": 10,
+    "hijriDay": 1,
+    "hijriDate": "1 Shawwal",
+    "date": "2027-03-09",
+    "description": "Festival of Breaking the Fast, celebrating the completion of Ramadan with gratitude and joy.",
+    "icon": "moon"
+  },
+  {
+    "name": "Day of Arafah",
+    "hijriMonth": 12,
+    "hijriDay": 9,
+    "hijriDate": "9 Dhul Hijjah",
+    "date": "2027-05-15",
+    "description": "The pinnacle of Hajj; fasting on this day expiates the sins of the previous and coming year.",
+    "icon": "mosque"
+  },
+  {
+    "name": "Eid al-Adha",
+    "hijriMonth": 12,
+    "hijriDay": 10,
+    "hijriDate": "10 Dhul Hijjah",
+    "date": "2027-05-16",
+    "description": "Festival of Sacrifice, honoring the devotion and obedience of Prophet Ibrahim (AS).",
+    "icon": "mosque"
+  },
+  {
+    "name": "Martyrdom of Hazrat Usman (RA)",
+    "hijriMonth": 12,
+    "hijriDay": 18,
+    "hijriDate": "18 Dhul Hijjah",
+    "date": "2027-05-24",
+    "description": "Observing the martyrdom of the third Caliph of Islam, Hazrat Usman ibn Affan (RA).",
+    "icon": "mosque"
   }
 ]

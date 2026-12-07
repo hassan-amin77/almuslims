@@ -346,9 +346,9 @@ function CategoriesPageContent() {
           <span className="text-xs font-bold uppercase tracking-wider text-gray-400">Featured Streams</span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-4">
           {dynamicCategories
-            .filter((cat) => ["quran", "dua"].includes(cat.id.toLowerCase()))
+            .filter((cat) => ["quran", "dua", "wishes"].includes(cat.id.toLowerCase()))
             .map((cat) => {
               const isSelected = activeCategory.toLowerCase() === cat.id.toLowerCase();
               return (

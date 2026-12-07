@@ -292,6 +292,50 @@ export function GeneralIcon({
   );
 }
 
+// 11. Islamic Wishes (Lantern & Crescent Greeting Motif)
+export function WishesIcon({
+  className = "w-6 h-6",
+  primaryColor = "currentColor",
+  secondaryColor = "#D48C46"
+}: IconProps) {
+  return (
+    <svg className={className} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      {/* Top Hanging Ring & Cord */}
+      <path d="M24 5V10" stroke={secondaryColor} strokeWidth="2" strokeLinecap="round" />
+      <circle cx="24" cy="4.5" r="1.5" fill={secondaryColor} />
+      {/* Lantern Dome */}
+      <path
+        d="M17 16C17 12.5 20 10 24 10C28 10 31 12.5 31 16H17Z"
+        stroke={primaryColor}
+        strokeWidth="2"
+        strokeLinejoin="round"
+        fill="currentColor"
+        fillOpacity="0.08"
+      />
+      {/* Lantern Body */}
+      <path
+        d="M15 16H33L30 33H18L15 16Z"
+        stroke={primaryColor}
+        strokeWidth="2.2"
+        strokeLinejoin="round"
+      />
+      {/* Glowing Crescent Inside */}
+      <path
+        d="M25.5 20.5C22.8 20.5 21 22.3 21 24.8C21 27.3 22.8 29 25.5 29C26.4 29 27.2 28.7 27.8 28.2C26.1 28 24.8 26.6 24.8 24.8C24.8 23 26.1 21.6 27.8 21.3C27.2 20.8 26.4 20.5 25.5 20.5Z"
+        fill={secondaryColor}
+      />
+      {/* Lantern Base */}
+      <path d="M16 36H32" stroke={primaryColor} strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M18 33L16 36M30 33L32 36" stroke={primaryColor} strokeWidth="2" strokeLinecap="round" />
+      {/* Festive Sparkles */}
+      <circle cx="10" cy="20" r="1.4" fill={secondaryColor} />
+      <circle cx="38" cy="20" r="1.4" fill={secondaryColor} />
+      <circle cx="12" cy="12" r="1" fill={secondaryColor} />
+      <circle cx="36" cy="12" r="1" fill={secondaryColor} />
+    </svg>
+  );
+}
+
 // Master Icon Resolver
 export function PremiumIslamicIcon({
   type,
@@ -327,6 +371,8 @@ export function PremiumIslamicIcon({
       return <LifestyleIcon className={className} primaryColor={primaryColor} secondaryColor={secondaryColor} />;
     case "general":
       return <GeneralIcon className={className} primaryColor={primaryColor} secondaryColor={secondaryColor} />;
+    case "wishes":
+      return <WishesIcon className={className} primaryColor={primaryColor} secondaryColor={secondaryColor} />;
     case "all":
     default:
       return <AllCategoriesIcon className={className} primaryColor={primaryColor} secondaryColor={secondaryColor} />;
