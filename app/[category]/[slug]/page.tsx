@@ -1,24 +1,27 @@
 import React from "react";
 import type { Metadata } from "next";
-import { redirect } from "next/navigation";
-import { articles, getArticleUrl } from "@/data/articles";
+import { notFound, redirect } from "next/navigation";
+import { articles, getArticleCategoryPath, getArticleUrl } from "@/data/articles";
 import ArticleView from "@/components/modules/blog/ArticleView";
-import Link from "next/link";
 
 interface PageProps {
   params: Promise<{ category: string; slug: string }>;
 }
 
+function findArticleByCategoryAndSlug(category: string, slug: string) {
+  const normalizedCategory = category.toLowerCase().trim();
+  return articles.find(
+    (a) =>
+      (a.slug === slug || String(a.id) === String(slug)) &&
+      (getArticleCategoryPath(a.categoryId) === normalizedCategory ||
+        a.categoryId.toLowerCase() === normalizedCategory ||
+        a.category.toLowerCase().replace(/\s+/g, "-") === normalizedCategory)
+  );
+}
+
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { category, slug } = await params;
-
-  const article =
-    articles.find(
-      (a) =>
-        (a.slug === slug || String(a.id) === String(slug)) &&
-        (a.categoryId.toLowerCase() === category.toLowerCase() ||
-          a.category.toLowerCase().replace(/\s+/g, "-") === category.toLowerCase())
-    ) || articles.find((a) => a.slug === slug || String(a.id) === String(slug));
+  const article = findArticleByCategoryAndSlug(category, slug);
 
   if (!article) {
     return {
@@ -28,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const title = article.metaTitle || article.title;
   const description = article.metaDescription || article.excerpt;
-  const canonicalUrl = `/${category}/${slug}/`;
+  const canonicalUrl = `${getArticleUrl(article).replace(/\/$/, "")}/`;
 
   return {
     title,
@@ -70,23 +73,10 @@ export default async function CategoryArticlePage({ params }: PageProps) {
     }
   }
 
-  const article =
-    articles.find(
-      (a) =>
-        (a.slug === slug || String(a.id) === String(slug)) &&
-        (a.categoryId.toLowerCase() === category.toLowerCase() ||
-          a.category.toLowerCase().replace(/\s+/g, "-") === category.toLowerCase())
-    ) || articles.find((a) => a.slug === slug || String(a.id) === String(slug));
+  const article = findArticleByCategoryAndSlug(category, slug);
 
   if (!article) {
-    return (
-      <div className="min-h-screen flex flex-col items-center justify-center bg-[#FDFCF9] p-6 text-center">
-        <p className="text-red-500 font-bold mb-4">Article Not Found</p>
-        <Link href="/categories" className="px-6 py-2 bg-primary text-white rounded-xl shadow-lg">
-          Back to Categories
-        </Link>
-      </div>
-    );
+    notFound();
   }
 
   return <ArticleView article={article} />;

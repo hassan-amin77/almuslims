@@ -164,16 +164,19 @@ function CategoriesPageContent() {
     setTimeout(() => setToastMessage(null), 3000);
   };
 
-  // Find Featured Article (strictly from active category if category is selected)
+  // Find Featured Article (always show the most recent article, strictly from active category if selected)
   const featuredArticle = useMemo(() => {
-    if (activeCategory === "all") {
-      return articles.find((a) => a.isFeatured) || articles[0];
-    }
-    return (
-      articles.find((a) => a.categoryId.toLowerCase() === activeCategory.toLowerCase() && a.isFeatured) ||
-      articles.find((a) => a.categoryId.toLowerCase() === activeCategory.toLowerCase()) ||
-      null
-    );
+    const pool =
+      activeCategory === "all"
+        ? articles
+        : articles.filter((a) => a.categoryId.toLowerCase() === activeCategory.toLowerCase());
+
+    if (pool.length === 0) return null;
+
+    return [...pool].sort((a, b) => {
+      const dateDiff = new Date(b.date).getTime() - new Date(a.date).getTime();
+      return dateDiff !== 0 ? dateDiff : Number(b.id) - Number(a.id);
+    })[0];
   }, [activeCategory]);
 
   // Filter and sort articles

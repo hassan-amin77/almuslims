@@ -1306,7 +1306,7 @@ export const articles: Article[] = [
     ]
   },
 
-  // ─── WISHES ───
+  // ─── QURAN ───
 
   {
     id: "5",
@@ -1314,9 +1314,9 @@ export const articles: Article[] = [
     title: "Surah Al-Mulk: 7 Powerful Life Lessons for Muslims Today",
     metaTitle: "Surah Al-Mulk: 7 Powerful Life Lessons for Muslims Today",
     metaDescription: "Discover 7 powerful life lessons from Surah Al-Mulk and learn how its Quranic teachings can strengthen your faith, improve your daily life, and prepare you for the Hereafter.",
-    category: "Wishes",
-    categoryId: "wishes",
-    image: "/blogs/Wishes/life-lessons-of-surah-al-mulk.jpg",
+    category: "Quran",
+    categoryId: "quran",
+    image: "/blogs/Quran/life-lessons-of-surah-al-mulk.jpg",
     noindex: true,
     excerpt: "For Muslims today, especially those balancing faith with busy lifestyles, family responsibilities, and modern-day challenges, the Quran offers timeless guidance that remains relevant in every generation. One beautiful example is Surah Al-Mulk, the 67th chapter of the Holy Quran.",
     content: `
