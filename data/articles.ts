@@ -1317,7 +1317,7 @@ export const articles: Article[] = [
     category: "Quran",
     categoryId: "quran",
     image: "/blogs/Quran/life-lessons-of-surah-al-mulk.jpg",
-    noindex: true,
+    noindex: false,
     excerpt: "For Muslims today, especially those balancing faith with busy lifestyles, family responsibilities, and modern-day challenges, the Quran offers timeless guidance that remains relevant in every generation. One beautiful example is Surah Al-Mulk, the 67th chapter of the Holy Quran.",
     content: `
       <p>Have you ever been so busy building your future that you forgot to think about your purpose in life? Between earning money, meeting deadlines, managing family responsibilities, and keeping up with the demands of modern society, it is easy to become disconnected from our spiritual responsibilities.</p>
