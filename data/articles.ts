@@ -1481,7 +1481,7 @@ export const articles: Article[] = [
     category: "Wishes",
     categoryId: "wishes",
     image: "/blogs/Wishes/ramadan-mubarak-wishes-2027.jpg",
-    noindex: true,
+    noindex: false,
     excerpt: "Ramadan is a beautiful time of faith, kindness, gratitude, and togetherness. Discover 100+ Ramadan Mubarak wishes, heartfelt messages, inspirational quotes, and meaningful duas to share with your family, friends, and loved ones.",
     content: `
       <p>Ramadan is a beautiful time of faith, kindness, gratitude, and togetherness. It is a special month when Muslims worldwide come together to fast, pray, help others, and strengthen their relationship with Allah. It is also the perfect opportunity to share love and happiness through meaningful Ramadan Mubarak wishes and heartfelt messages.</p>
@@ -1801,7 +1801,7 @@ export const articles: Article[] = [
     category: "Dua",
     categoryId: "dua",
     image: "/blogs/Dua/dua-for-fasting-in-ramadan.webp",
-    noindex: true,
+    noindex: false,
     excerpt: "Ramadan is one of the most blessed months in Islam. Learn the correct fasting intention (niyyah), authentic supplications for breaking the fast, Arabic text, transliteration, English meanings, and Sunnah practices supported by the Quran and Sunnah.",
     content: `
       <p>Ramadan is one of the most blessed months in Islam. It is a time when Muslims strengthen their faith, seek forgiveness, increase their worship, and grow closer to Allah. Fasting during this sacred month is an important act of worship that teaches patience, self-discipline, gratitude, and taqwa (consciousness of Allah).</p>
