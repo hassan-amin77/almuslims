@@ -1788,6 +1788,257 @@ export const articles: Article[] = [
         a: "\"Ramadan Mubarak! May your home be filled with peace, your heart with faith, and your life with happiness.\""
       }
     ]
+  },
+
+  // ─── DUA ───
+
+  {
+    id: "7",
+    slug: "dua-for-fasting-in-ramadan",
+    title: "Dua for Fasting in Ramadan: Arabic, Transliteration, Meaning and Authentic References",
+    metaTitle: "Dua for Fasting in Ramadan: Arabic, Meaning & Sunnah",
+    metaDescription: "Learn the dua for fasting in Ramadan with Arabic, transliteration, English meaning, authentic Hadith references, fasting intention, and Sunnah practices.",
+    category: "Dua",
+    categoryId: "dua",
+    image: "/blogs/Dua/dua-for-fasting-in-ramadan.webp",
+    noindex: true,
+    excerpt: "Ramadan is one of the most blessed months in Islam. Learn the correct fasting intention (niyyah), authentic supplications for breaking the fast, Arabic text, transliteration, English meanings, and Sunnah practices supported by the Quran and Sunnah.",
+    content: `
+      <p>Ramadan is one of the most blessed months in Islam. It is a time when Muslims strengthen their faith, seek forgiveness, increase their worship, and grow closer to Allah. Fasting during this sacred month is an important act of worship that teaches patience, self-discipline, gratitude, and taqwa (consciousness of Allah).</p>
+      <p>Many Muslims search for the dua for fasting in Ramadan because they want to know what to recite before starting their fast and when breaking it at sunset. They also want to understand the correct fasting intention (niyyah) and the supplications supported by the Quran and Sunnah.</p>
+      <p>Islam teaches that fasting is not simply about avoiding food and drink. It is also an opportunity to remember Allah, improve our character, avoid sinful behaviour, and make sincere dua. Understanding the <b><a href="/dua/dua-meaning-in-islam">meaning of dua in Islam</a></b> helps Muslims appreciate the importance of supplication and develop a stronger connection with Allah.</p>
+      <p>In this guide, you will learn the correct intention for Ramadan fasting, authentic supplications for breaking the fast, their Arabic text, transliteration, English meanings, and important Islamic references.</p>
+
+      <h2 id="what-is-dua-for-fasting">What Is the Dua for Fasting in Ramadan?</h2>
+      <p>The intention (niyyah) is an essential part of worship in Islam. A Muslim should intend in their heart to observe the Ramadan fast for the sake of Allah.</p>
+      <p>However, there is an important distinction: no specific Arabic dua is established in an authentic hadith that Muslims must recite before beginning every Ramadan fast. Intention is formed in the heart; reciting a specific formula aloud is not required.</p>
+      <p>The Prophet Muhammad صلى الله عليه وسلم explained the importance of intention in the following hadith:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Innamal-a'malu bin-niyyati wa innama likullimri'in ma nawa.</p>
+      <p><strong>English Meaning:</strong></p>
+      <blockquote>"Actions are judged by intentions, and every person will get the reward according to what they have intended."</blockquote>
+      <p><strong>Reference:</strong> Sahih al-Bukhari 1.</p>
+      <p>This hadith explains why sincerity and intention matter in every act of worship, including fasting.</p>
+
+      <h2 id="dua-before-fasting-niyyah">Dua Before Fasting in Ramadan (Niyyah)</h2>
+      <p>Many Muslims learn a specific fasting intention during childhood and recite it before Sehri. Although people commonly use these words, it is important to understand that this particular wording is not established as a required prophetic supplication.</p>
+
+      <h3 id="commonly-recited-fasting-intention">Commonly Recited Fasting Intention</h3>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ شَهْرِ رَمَضَانَ</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Nawaitu sawma ghadin 'an ada'i fardi shahri Ramadan.</p>
+      <p><strong>Meaning:</strong></p>
+      <blockquote>"I intend to observe tomorrow's obligatory fast of the month of Ramadan."</blockquote>
+      <p><strong>Important Islamic clarification:</strong> This is a commonly circulated wording for expressing the intention to fast. It should not be presented as an authentic dua taught by the Prophet Muhammad صلى الله عليه وسلم. A Muslim can make the intention in the heart without reciting these words.</p>
+
+      <h3 id="how-to-make-niyyah">How to Make Niyyah for Ramadan Fasting?</h3>
+      <p>Making the intention is simple. A Muslim should:</p>
+      <ol>
+        <li>Have a sincere intention in the heart to observe the obligatory Ramadan fast.</li>
+        <li>Understand that the fast is being observed for the sake of Allah.</li>
+        <li>Make the intention within the relevant time required for an obligatory fast.</li>
+        <li>Avoid believing that a particular Arabic sentence is compulsory.</li>
+      </ol>
+      <p>The Prophet Muhammad صلى الله عليه وسلم said:</p>
+      <blockquote>"Whoever does not determine to fast before dawn does not fast."</blockquote>
+      <p><strong>Reference:</strong> Sunan Abi Dawud 2454. This narration is graded Sahih by Al-Albani. Scholars discuss its application to different types of fasting, so specific rulings can vary by Islamic school of thought.</p>
+
+      <h2 id="dua-for-breaking-fast-iftar">Dua for Breaking Fast in Ramadan (Iftar Dua)</h2>
+      <p>Breaking the fast at sunset is another important moment during Ramadan. Muslims should remember Allah, thank Him for providing food and drink, and make supplications.</p>
+      <p>A supplication reported from the Prophet Muhammad صلى الله عليه وسلم when breaking his fast is:</p>
+
+      <h3 id="authentic-dua-breaking-fast">Authentic Dua for Breaking the Fast</h3>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Dhahaba al-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha Allah.</p>
+      <p><strong>English Meaning:</strong></p>
+      <blockquote>"The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills."</blockquote>
+      <p><strong>Hadith Reference:</strong> Sunan Abi Dawud 2357.</p>
+      <p><strong>Grading:</strong> Hasan (good), graded by Al-Albani.</p>
+      <p>This supplication reminds Muslims that the physical hardship of fasting has ended and that the reward of their worship is with Allah.</p>
+
+      <h3 id="when-to-recite-iftar-dua">When Should You Recite This Iftar Dua?</h3>
+      <p>This supplication is reported as something the Prophet صلى الله عليه وسلم said when breaking his fast. Muslims can recite it after breaking the fast.</p>
+      <p>Before eating or drinking, Muslims should also say:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">بِسْمِ اللَّهِ</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Bismillah.</p>
+      <p><strong>Meaning:</strong></p>
+      <p>"In the name of Allah."</p>
+      <p>Saying Bismillah before eating is part of the general Sunnah of eating, not a special fasting formula.</p>
+
+      <h3 id="allahumma-laka-sumtu">Is "Allahumma Laka Sumtu" an Authentic Dua for Iftar?</h3>
+      <p>Many Muslims are familiar with the following popular supplication:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Allahumma laka sumtu wa 'ala rizqika aftartu.</p>
+      <p><strong>Meaning:</strong></p>
+      <blockquote>"O Allah, for You I have fasted, and with Your provision I have broken my fast."</blockquote>
+      <p>This wording is commonly printed in Ramadan calendars and taught in many communities.</p>
+      <p>However, its narration in Sunan Abi Dawud 2358 is considered weak by a number of hadith scholars. Therefore, it should not be confidently attributed to the Prophet صلى الله عليه وسلم as an established authentic Sunnah.</p>
+      <p>Muslims can make personal supplications in their own words when breaking their fast. For a supplication with a Hasan grading, the narration in Sunan Abi Dawud 2357 mentioned above is a stronger choice.</p>
+
+      <h2 id="what-quran-says-about-fasting">What Does the Quran Say About Fasting in Ramadan?</h2>
+      <p>The Quran explains the importance, purpose, and spiritual benefits of fasting. Allah has made fasting obligatory for Muslims and described its purpose as developing taqwa.</p>
+
+      <h3 id="fasting-develops-taqwa">1. Fasting Develops Taqwa</h3>
+      <p>Allah says in the Quran:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Ya ayyuhal-ladhina amanu kutiba 'alaykumus-siyamu kama kutiba 'alal-ladhina min qablikum la'allakum tattaqun.</p>
+      <p><strong>English Meaning:</strong></p>
+      <blockquote>"O believers! Fasting is prescribed for you—as it was prescribed for those before you—so perhaps you will become mindful of Allah."</blockquote>
+      <p><strong>Reference:</strong> Surah Al-Baqarah 2:183.</p>
+      <p>This verse explains that fasting is not merely an act of physical discipline. Its deeper purpose is to develop righteousness, patience, and awareness of Allah.</p>
+
+      <h3 id="ramadan-month-of-quran">2. Ramadan Is the Month of the Quran</h3>
+      <p>Allah says:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Shahru Ramadan alladhi unzila fihil-Qur'anu hudan lin-nasi wa bayyinatin minal-huda wal-furqan.</p>
+      <p><strong>English Meaning:</strong></p>
+      <blockquote>"Ramadan is the month in which the Quran was revealed as guidance for humanity, with clear proofs of guidance and the decisive authority."</blockquote>
+      <p><strong>Reference:</strong> Surah Al-Baqarah 2:185.</p>
+      <p>This verse reminds Muslims to increase their Quran recitation, reflection, and understanding during Ramadan.</p>
+
+      <h3 id="allah-encourages-dua">3. Allah Encourages His Servants to Make Dua</h3>
+      <p>One of the most meaningful verses in the passage about Ramadan is:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Wa idha sa'alaka 'ibadi 'anni fa inni qarib, ujibu da'watad-da'i idha da'an.</p>
+      <p><strong>English Meaning:</strong></p>
+      <blockquote>"When My servants ask you about Me, I am truly near. I respond to the prayer of the one who calls upon Me."</blockquote>
+      <p><strong>Reference:</strong> Surah Al-Baqarah 2:186.</p>
+      <p>This verse appears within the passage discussing Ramadan and fasting. It reminds believers that Allah is near and that they should call upon Him with sincerity and faith.</p>
+
+      <h2 id="best-times-make-dua-ramadan">Best Times to Make Dua During Ramadan</h2>
+      <p>Ramadan provides many opportunities to make sincere supplications. Muslims should use these moments to ask Allah for forgiveness, guidance, mercy, and blessings.</p>
+
+      <h3 id="while-observing-fast">1. While Observing the Fast</h3>
+      <p>A fasting Muslim should remember Allah throughout the day and make dua for personal needs, family, and the Muslim community.</p>
+
+      <h3 id="at-time-of-iftar">2. At the Time of Iftar</h3>
+      <p>The time of breaking the fast is an important opportunity to make dua. A Muslim can ask Allah for forgiveness, acceptance of worship, good health, and guidance.</p>
+
+      <h3 id="during-last-third-of-night">3. During the Last Third of the Night</h3>
+      <p>The last third of the night is a special time for supplication and seeking forgiveness.</p>
+      <p>The Prophet Muhammad صلى الله عليه وسلم explained that Allah descends to the lowest heaven during the last third of every night and calls His servants to ask Him and seek His forgiveness.</p>
+      <p><strong>Reference:</strong> Sahih al-Bukhari 1145 and Sahih Muslim 758.</p>
+
+      <h3 id="during-laylat-al-qadr">4. During Laylat al-Qadr</h3>
+      <p>The last ten nights of Ramadan contain Laylat al-Qadr, a night described in the Quran as better than a thousand months.</p>
+      <p>Aisha (RA) asked the Prophet Muhammad صلى الله عليه وسلم what she should say if she knew which night was Laylat al-Qadr.</p>
+      <p>He taught her the following dua.</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni.</p>
+      <p><strong>English Meaning:</strong></p>
+      <blockquote>"O Allah, You are Most Forgiving, and You love forgiveness, so forgive me."</blockquote>
+      <p><strong>Reference:</strong> Jami' at-Tirmidhi 3513.</p>
+
+      <h2 id="sunnah-practices-while-fasting">Sunnah Practices to Follow While Fasting</h2>
+      <p>Along with reciting authentic supplications, Muslims should follow the teachings of the Prophet Muhammad صلى الله عليه وسلم during Ramadan.</p>
+
+      <h3 id="eat-suhoor-before-fajr">1. Eat Suhoor Before Fajr</h3>
+      <p>Suhoor is the pre-dawn meal eaten before beginning the fast. The Prophet صلى الله عليه وسلم encouraged Muslims to eat Suhoor because it contains blessings.</p>
+      <p><strong>Hadith Reference:</strong> Sahih al-Bukhari 1923 and Sahih Muslim 1095.</p>
+
+      <h3 id="break-fast-at-sunset">2. Break the Fast at Sunset</h3>
+      <p>Muslims should break their fast when the sun has set. Delaying Iftar without a valid reason is contrary to the Sunnah.</p>
+      <p><strong>Hadith Reference:</strong> Sahih al-Bukhari 1957 and Sahih Muslim 1098.</p>
+
+      <h3 id="break-fast-with-dates">3. Break the Fast with Dates When Available</h3>
+      <p>Anas ibn Malik (RA) reported that the Prophet صلى الله عليه وسلم would break his fast with fresh dates before praying. If fresh dates were unavailable, he would use dried dates; if those were unavailable, he would drink some water.</p>
+      <p><strong>Hadith Reference:</strong> Sunan Abi Dawud 2356.</p>
+
+      <h3 id="increase-quran-recitation">4. Increase Quran Recitation</h3>
+      <p>Ramadan is the month of the Quran. Muslims should try to read, understand, and reflect upon its teachings regularly.</p>
+
+      <h3 id="avoid-arguments-bad-behaviour">5. Avoid Arguments and Bad Behaviour</h3>
+      <p>Fasting should improve a person's character as well as their worship.</p>
+      <p>The Prophet صلى الله عليه وسلم taught that if someone insults or fights a fasting person, they should say, "I am fasting."</p>
+      <p><strong>Hadith Reference:</strong> Sahih al-Bukhari 1904 and Sahih Muslim 1151.</p>
+
+      <h2 id="common-mistakes-dua-fasting">Common Mistakes About Dua for Fasting in Ramadan</h2>
+      <p>Many Muslims follow fasting practices without knowing which ones are established in authentic Islamic sources. Understanding these differences helps protect the accuracy of religious worship.</p>
+
+      <h3 id="mistake-arabic-niyyah-compulsory">1. Believing a Specific Arabic Niyyah Is Compulsory</h3>
+      <p>A specific Arabic sentence is not required for making the intention to fast. The intention is in the heart.</p>
+
+      <h3 id="mistake-attributing-weak-iftar-dua">2. Attributing Every Popular Iftar Dua to the Prophet صلى الله عليه وسلم</h3>
+      <p>Some commonly circulated supplications have weak narrations. Muslims should check their references before attributing them to the Prophet صلى الله عليه وسلم.</p>
+
+      <h3 id="mistake-only-arabic-dua">3. Thinking Dua Can Only Be Made in Arabic</h3>
+      <p>Muslims can make personal supplications in their own language. Allah understands every language and knows what is in the hearts.</p>
+
+      <h3 id="mistake-forgetting-spiritual-purpose">4. Forgetting the Spiritual Purpose of Fasting</h3>
+      <p>Fasting is not only about avoiding food and drink. Muslims should also avoid lying, backbiting, arguments, and other sinful behaviour.</p>
+
+      <h2 id="conclusion">Conclusion</h2>
+      <p>The <b><a href="/dua-collection">dua</a></b> for fasting in Ramadan is an important topic for Muslims who want to observe their fast according to the Quran and Sunnah. The most important thing to remember is that making the intention in the heart is essential, but reciting a particular Arabic fasting formula is not compulsory.</p>
+      <p>Muslims should also learn the authentic supplication reported for breaking the fast, increase their Quran recitation, follow the Sunnah of Suhoor and Iftar, and make sincere dua throughout this blessed month.</p>
+      <p>May Allah accept our fasting, prayers, and good deeds, forgive our shortcomings, and allow us to benefit from the blessings of Ramadan. Ameen.</p>
+    `,
+    author: "AlMuslims Editorial Team",
+    authorImg: "/favicon.png",
+    authorRole: "Islamic Knowledge Team",
+    isVerified: true,
+    date: "2026-12-12",
+    displayDate: "December 12, 2026",
+    readTime: "9 min read",
+    level: "Beginner",
+    isFeatured: false,
+    topics: ["Ramadan", "Dua", "Fasting", "Sunnah"],
+    tableOfContents: [
+      { title: "What Is the Dua for Fasting in Ramadan?", id: "what-is-dua-for-fasting" },
+      { title: "Dua Before Fasting in Ramadan (Niyyah)", id: "dua-before-fasting-niyyah" },
+      { title: "Dua for Breaking Fast in Ramadan (Iftar Dua)", id: "dua-for-breaking-fast-iftar" },
+      { title: "What Does the Quran Say About Fasting?", id: "what-quran-says-about-fasting" },
+      { title: "Best Times to Make Dua During Ramadan", id: "best-times-make-dua-ramadan" },
+      { title: "Sunnah Practices to Follow While Fasting", id: "sunnah-practices-while-fasting" },
+      { title: "Common Mistakes About Dua for Fasting", id: "common-mistakes-dua-fasting" },
+      { title: "Conclusion", id: "conclusion" }
+    ],
+    faqs: [
+      {
+        q: "What Is the Dua Before Fasting in Ramadan?",
+        a: "There is no specific authentic prophetic dua required before fasting. A Muslim should make the intention in the heart to observe the fast for Allah."
+      },
+      {
+        q: "Is Niyyah Necessary for Ramadan Fasting?",
+        a: "Yes. Intention is essential for fasting. A Muslim should sincerely intend to observe the obligatory fast."
+      },
+      {
+        q: "What Is the Authentic Dua for Breaking the Fast?",
+        a: "The supplication reported in Sunan Abi Dawud 2357 is: \"Dhahaba al-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha Allah.\""
+      },
+      {
+        q: "Can I Make Dua in Urdu While Fasting?",
+        a: "Yes. You can make personal supplications in Urdu, English, or any language you understand."
+      },
+      {
+        q: "Is \"Allahumma Laka Sumtu\" an Authentic Hadith?",
+        a: "The narration containing these words in Sunan Abi Dawud 2358 is considered weak by a number of hadith scholars. It should not be presented as an established authentic prophetic dua."
+      },
+      {
+        q: "When Is the Best Time to Make Dua in Ramadan?",
+        a: "You can make dua throughout Ramadan. The time of Iftar, the last third of the night, and Laylat al-Qadr are especially important opportunities for supplication."
+      },
+      {
+        q: "Does Allah Accept the Dua of a Fasting Person?",
+        a: "Allah encourages His servants to call upon Him in Surah Al-Baqarah 2:186. Muslims should make dua with sincerity, faith, and patience."
+      }
+    ]
   }
 
 ];
