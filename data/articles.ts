@@ -1468,6 +1468,326 @@ export const articles: Article[] = [
         a: "It reminds us that Allah controls everything, life is a test, and everyone will return to Him."
       }
     ]
+  },
+
+  // ─── WISHES ───
+
+  {
+    id: "6",
+    slug: "ramadan-mubarak-wishes",
+    title: "100+ Best Ramadan Mubarak Wishes, Messages and Duas to Share in 2027",
+    metaTitle: "100+ Best Ramadan Mubarak Wishes, Messages and Duas (2027)",
+    metaDescription: "Discover 100+ of the best Ramadan Mubarak wishes, heartfelt messages, beautiful greetings, Islamic quotes, and duas to share with family and friends.",
+    category: "Wishes",
+    categoryId: "wishes",
+    image: "/blogs/Wishes/ramadan-mubarak-wishes-2027.jpg",
+    noindex: true,
+    excerpt: "Ramadan is a beautiful time of faith, kindness, gratitude, and togetherness. Discover 100+ Ramadan Mubarak wishes, heartfelt messages, inspirational quotes, and meaningful duas to share with your family, friends, and loved ones.",
+    content: `
+      <p>Ramadan is a beautiful time of faith, kindness, gratitude, and togetherness. It is a special month when Muslims worldwide come together to fast, pray, help others, and strengthen their relationship with Allah. It is also the perfect opportunity to share love and happiness through meaningful Ramadan Mubarak wishes and heartfelt messages.</p>
+      <p>Whether you want to send Ramadan greetings to your family, friends, husband, wife, colleagues, or loved ones, the right words can make someone feel special. A simple message filled with kindness and prayers can bring a smile to someone's face and remind them of this holy month's blessings.</p>
+      <p>In this article, we have collected 100+ Ramadan Mubarak wishes, beautiful Ramadan messages, inspirational quotes, and meaningful duas you can share on WhatsApp, Facebook, Instagram, text messages, or greeting cards.</p>
+      <p>Let's explore these beautiful Ramadan <b><a href="/categories?category=wishes">wishes</a></b> and spread happiness, peace, and blessings!</p>
+
+      <h2 id="best-ramadan-mubarak-wishes">1. Best Ramadan Mubarak Wishes</h2>
+      <p>Looking for beautiful Ramadan Mubarak wishes to share with your loved ones? Here are some heartfelt messages to welcome this blessed month.</p>
+      <ol start="1">
+        <li>Ramadan Mubarak! May Allah fill your life with happiness, peace, and countless blessings.</li>
+        <li>May this holy month bring you closer to Allah and strengthen your faith. Ramadan Kareem!</li>
+        <li>Wishing you a beautiful Ramadan filled with love, kindness, and spiritual growth.</li>
+        <li>May Allah accept your prayers, forgive your mistakes, and bless you with endless happiness.</li>
+        <li>Ramadan Mubarak! May every day of this month bring new opportunities for goodness.</li>
+        <li>May your heart be filled with faith, your home with happiness, and your life with Allah's blessings.</li>
+        <li>Wishing you and your family a peaceful and blessed Ramadan.</li>
+        <li>May this Ramadan bring forgiveness, patience, and success into your life.</li>
+        <li>Ramadan Kareem! May Allah guide your steps and make all your good wishes come true.</li>
+        <li>May this blessed month bring peace to your heart and happiness to your family.</li>
+      </ol>
+
+      <h2 id="short-ramadan-mubarak-wishes">2. Short Ramadan Mubarak Wishes</h2>
+      <p>Sometimes, a short and simple message is enough to express your feelings. These short Ramadan wishes are perfect for text messages, social media captions, and WhatsApp status updates.</p>
+      <ol start="11">
+        <li>Ramadan Mubarak! Stay blessed and keep smiling.</li>
+        <li>May Allah bless you this Ramadan and always.</li>
+        <li>Wishing you a peaceful and joyful Ramadan!</li>
+        <li>Ramadan Kareem! May your prayers be accepted.</li>
+        <li>May Allah fill your heart with peace and faith.</li>
+        <li>Have a blessed Ramadan full of happiness and love.</li>
+        <li>May this Ramadan bring endless blessings to your life.</li>
+        <li>Sending you warm wishes for a beautiful Ramadan.</li>
+        <li>May your fasts be easy and your prayers be accepted.</li>
+        <li>Ramadan Mubarak to you and your loved ones!</li>
+      </ol>
+
+      <h2 id="heartfelt-ramadan-wishes-family">3. Heartfelt Ramadan Wishes for Family</h2>
+      <p>Family makes every celebration more meaningful. Ramadan is a wonderful opportunity to remember your parents, siblings, children, and other family members in your prayers.</p>
+      <p>Share these beautiful Ramadan messages for family to make them feel loved and appreciated.</p>
+      <ol start="21">
+        <li>Ramadan Mubarak to my wonderful family! May Allah keep us united and fill our home with peace and happiness.</li>
+        <li>May this Ramadan strengthen our family bonds and bring us closer to Allah.</li>
+        <li>Wishing my family a month full of forgiveness, good health, and countless blessings.</li>
+        <li>May Allah protect every member of our family and guide us toward the right path.</li>
+        <li>Ramadan Mubarak! May our home always be filled with love, faith, and beautiful memories.</li>
+        <li>May Allah accept our fasting and prayers and grant our family a lifetime of happiness.</li>
+        <li>Sending heartfelt Ramadan wishes to the people who make my life beautiful. May Allah bless you all.</li>
+        <li>May this holy month bring more love, understanding, and kindness into our family.</li>
+        <li>May Allah remove our difficulties and replace them with peace and happiness.</li>
+        <li>Wishing my beloved family a blessed Ramadan filled with beautiful moments and accepted prayers.</li>
+      </ol>
+
+      <h2 id="ramadan-wishes-friends">4. Ramadan Wishes for Friends</h2>
+      <p>Friends make life more enjoyable, and Ramadan is a perfect time to remind them how much they mean to you. Send these Ramadan Mubarak messages to your friends and wish them a month full of blessings.</p>
+      <ol start="31">
+        <li>Ramadan Mubarak, my dear friend! May Allah bless you with success, happiness, and good health.</li>
+        <li>May this Ramadan bring you closer to your dreams and strengthen your faith.</li>
+        <li>Wishing you a month filled with peaceful prayers, happy moments, and endless blessings.</li>
+        <li>May Allah accept your duas and make every difficult situation easier for you.</li>
+        <li>Ramadan Kareem! I am grateful to have a wonderful friend like you.</li>
+        <li>May your days be filled with patience and your nights with beautiful prayers.</li>
+        <li>Sending you warm Ramadan greetings and wishing you a month full of happiness.</li>
+        <li>May Allah guide you, protect you, and bless you with everything good in life.</li>
+        <li>May this Ramadan bring new hope, positive changes, and beautiful opportunities into your life.</li>
+        <li>Ramadan Mubarak! May our friendship always grow with kindness, respect, and faith.</li>
+      </ol>
+
+      <h2 id="ramadan-kareem-messages-greetings">5. Ramadan Kareem Messages and Greetings</h2>
+      <p>Ramadan Kareem means "Generous Ramadan." It is a beautiful greeting that reflects generosity, kindness, and the spirit of giving.</p>
+      <p>Here are some thoughtful Ramadan Kareem messages you can share with anyone.</p>
+      <ol start="41">
+        <li>Ramadan Kareem! May this generous month bring peace, mercy, and happiness into your life.</li>
+        <li>May the blessings of Ramadan fill your home with joy and your heart with gratitude.</li>
+        <li>Wishing you a month of kindness, forgiveness, and beautiful spiritual moments.</li>
+        <li>May Allah reward your patience and accept every good deed you perform.</li>
+        <li>Ramadan Kareem! May your life shine with the light of faith and happiness.</li>
+        <li>May this blessed month remind us to care for others and appreciate our blessings.</li>
+        <li>Sending warm Ramadan greetings to you and your family. May Allah bless you always.</li>
+        <li>May every sunrise bring hope and every sunset bring gratitude this Ramadan.</li>
+        <li>Wishing you a meaningful Ramadan filled with love, generosity, and devotion.</li>
+        <li>May Allah make this Ramadan a source of peace and positive change in your life.</li>
+      </ol>
+
+      <h2 id="islamic-ramadan-wishes-quotes">6. Islamic Ramadan Wishes and Quotes</h2>
+      <p>Ramadan is not only about avoiding food and drink during fasting hours. It is also a time to improve our character, practice patience, help people, and strengthen our connection with Allah.</p>
+      <p>Here are some inspirational Islamic Ramadan wishes and original reflections.</p>
+      <ol start="51">
+        <li>May Allah guide your heart toward goodness and keep you firm in your faith.</li>
+        <li>Ramadan is a beautiful reminder that patience, gratitude, and kindness can change our lives.</li>
+        <li>May your fasting teach you patience and your prayers bring you closer to Allah.</li>
+        <li>Let this Ramadan be the beginning of a stronger relationship with your Creator.</li>
+        <li>May Allah forgive your past mistakes and guide you toward a better future.</li>
+        <li>The beauty of Ramadan is found in sincere prayers, generous hearts, and acts of kindness.</li>
+        <li>May your faith grow stronger with every prayer and every good deed.</li>
+        <li>Ramadan reminds us that true happiness comes from gratitude and a peaceful heart.</li>
+        <li>May Allah fill your life with His mercy and guide you through every challenge.</li>
+        <li>Use this blessed month to become a better person and spread kindness wherever you go.</li>
+      </ol>
+
+      <h2 id="beautiful-ramadan-duas-blessings">7. Beautiful Ramadan Duas for Blessings</h2>
+      <p>Making dua is an important part of Ramadan. It is a beautiful way to ask Allah for forgiveness, guidance, protection, good health, and happiness.</p>
+      <p>Here are some meaningful duas and prayer messages to remember throughout the holy month.</p>
+
+      <h3 id="dua-for-forgiveness">1. Dua for forgiveness</h3>
+      <p>O Allah, forgive our sins, accept our repentance, and guide us toward the path of righteousness.</p>
+
+      <h3 id="dua-for-peace">2. Dua for peace</h3>
+      <p>O Allah, fill our hearts with peace, remove our worries, and bless our homes with happiness.</p>
+
+      <h3 id="dua-for-family">3. Dua for family</h3>
+      <p>O Allah, protect our parents, siblings, children, and loved ones. Keep them safe and grant them good health.</p>
+
+      <h3 id="dua-for-guidance">4. Dua for guidance</h3>
+      <p>O Allah, guide us toward what is right and help us stay away from everything that takes us away from You.</p>
+
+      <h3 id="dua-for-accepted-prayers">5. Dua for accepted prayers</h3>
+      <p>O Allah, accept our duas, our fasting, our prayers, and all the good deeds we perform during Ramadan.</p>
+
+      <h3 id="dua-for-patience">6. Dua for patience</h3>
+      <p>O Allah, grant us patience during difficult times and help us remain grateful in every situation.</p>
+
+      <h3 id="dua-for-good-health">7. Dua for good health</h3>
+      <p>O Allah, bless us with good health, strength, and the ability to worship You sincerely.</p>
+
+      <h3 id="dua-for-success">8. Dua for success</h3>
+      <p>O Allah, bless our efforts, make our responsibilities easier, and grant us success in this life and the Hereafter.</p>
+
+      <h3 id="dua-for-protection">9. Dua for protection</h3>
+      <p>O Allah, protect our families and us from harm, difficulties, and evil. Keep us under Your mercy.</p>
+
+      <h3 id="dua-for-laylat-al-qadr">10. Dua for Laylat al-Qadr</h3>
+      <p>O Allah, allow us to witness Laylat al-Qadr and grant us forgiveness and mercy.</p>
+      <p><strong>A well-known dua for the Night of Decree (Laylat al-Qadr):</strong></p>
+      <p><strong>Arabic:</strong> <span class="font-arabic text-xl">اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي</span></p>
+      <p><strong>Transliteration:</strong> Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni.</p>
+      <p><strong>Meaning:</strong> O Allah, You are Most Forgiving, and You love forgiveness, so forgive me.</p>
+
+      <h2 id="ramadan-wishes-husband-wife">8. Ramadan Wishes for Husband and Wife</h2>
+      <p>Ramadan is also a beautiful time for married couples to strengthen their relationship through prayer, love, patience, and understanding.</p>
+
+      <h3 id="ramadan-wishes-for-husband">Ramadan wishes for husband.</h3>
+      <ol start="61">
+        <li>Ramadan Mubarak, my love! May Allah bless you with happiness, success, and endless peace.</li>
+        <li>May Allah strengthen your faith and make every day of Ramadan beautiful for you.</li>
+        <li>I pray that Allah accepts your fasts, answers your duas, and always protects you.</li>
+        <li>May this Ramadan bring us closer to Allah and make our relationship stronger.</li>
+        <li>Wishing my wonderful husband a blessed Ramadan filled with love and happiness.</li>
+      </ol>
+
+      <h3 id="ramadan-wishes-for-wife">Ramadan wishes for wife.</h3>
+      <ol start="66">
+        <li>Ramadan Mubarak to my beautiful wife! May Allah fill your heart with peace and happiness.</li>
+        <li>May Allah reward your kindness, accept your prayers, and bless you with good health.</li>
+        <li>I pray that this Ramadan brings endless blessings and beautiful moments into your life.</li>
+        <li>May our home always remain full of love, faith, and Allah's mercy.</li>
+        <li>Wishing you a peaceful Ramadan, my love. May all your good duas be accepted.</li>
+      </ol>
+
+      <h2 id="ramadan-messages-parents">9. Ramadan Messages for Parents</h2>
+      <p>Parents deserve our love, respect, and sincere prayers. Ramadan is a perfect opportunity to thank them for everything they have done for us.</p>
+      <ol start="71">
+        <li>Ramadan Mubarak, Mom and Dad! May Allah bless you with a long, healthy, and happy life.</li>
+        <li>May Allah reward you for every sacrifice you have made for our family.</li>
+        <li>I pray that Allah protects you and grants you peace in this life and the Hereafter.</li>
+        <li>May your Ramadan be filled with accepted prayers, happiness, and countless blessings.</li>
+        <li>Thank you for your endless love and guidance. May Allah always keep you smiling.</li>
+      </ol>
+
+      <h2 id="ramadan-messages-colleagues">10. Ramadan Messages for Colleagues and Coworkers</h2>
+      <p>Sharing Ramadan greetings with colleagues is a thoughtful way to show respect and appreciation. These messages are suitable for professional emails, workplace chats, and business contacts.</p>
+      <ol start="76">
+        <li>Wishing you and your family a peaceful and blessed Ramadan.</li>
+        <li>Ramadan Mubarak! May this month bring you success, happiness, and personal growth.</li>
+        <li>May this Ramadan inspire you with patience, positivity, and new opportunities.</li>
+        <li>Wishing you a month filled with peace, prosperity, and meaningful moments.</li>
+        <li>Ramadan Kareem! May your hard work be rewarded and your prayers be accepted.</li>
+      </ol>
+
+      <h2 id="inspirational-ramadan-quotes">11. Inspirational Ramadan Quotes</h2>
+      <p>Looking for inspirational Ramadan quotes for social media posts, captions, or greeting cards? These original reflections capture the spirit of the holy month.</p>
+      <ol start="81">
+        <li>Ramadan is a journey of patience, gratitude, and spiritual growth.</li>
+        <li>A peaceful heart and a grateful soul are among the greatest blessings of Ramadan.</li>
+        <li>The real beauty of Ramadan is not only in fasting but also in becoming kinder.</li>
+        <li>Let your prayers be sincere, your heart be generous, and your actions be meaningful.</li>
+        <li>Ramadan teaches us that even the smallest act of kindness can make a difference.</li>
+        <li>A month of fasting can inspire a lifetime of gratitude and self-discipline.</li>
+        <li>The best way to celebrate Ramadan is by spreading love and helping those in need.</li>
+        <li>Let every prayer bring you closer to the person you want to become.</li>
+        <li>Ramadan is a reminder to appreciate what we have and share with those who have less.</li>
+        <li>May the lessons of Ramadan remain in our hearts throughout the year.</li>
+      </ol>
+
+      <h2 id="ramadan-wishes-whatsapp-social-media">12. Ramadan Wishes for WhatsApp and Social Media</h2>
+      <p>Want to share beautiful Ramadan greetings on WhatsApp, Facebook, or Instagram? These short and engaging messages are perfect for captions, stories, and status updates.</p>
+      <ol start="91">
+        <li>Ramadan Mubarak! May Allah bless your journey with peace and happiness.</li>
+        <li>A new Ramadan, a new opportunity to grow spiritually. Stay blessed!</li>
+        <li>May this Ramadan bring light to your heart and blessings to your home.</li>
+        <li>Prayers, patience, gratitude, and love. Wishing everyone a blessed Ramadan!</li>
+        <li>May Allah accept every fast and every sincere dua. Ramadan Kareem!</li>
+        <li>Let kindness be your habit and gratitude be your lifestyle this Ramadan.</li>
+        <li>Wishing everyone a month filled with forgiveness and beautiful blessings.</li>
+        <li>May your Ramadan be as beautiful as the prayers in your heart.</li>
+        <li>Sending love and warm wishes to everyone celebrating Ramadan.</li>
+        <li>Ramadan Mubarak! May peace and happiness surround you and your family.</li>
+      </ol>
+
+      <h2 id="first-day-of-ramadan-wishes">13. First Day of Ramadan Wishes</h2>
+      <p>The first day of Ramadan is a special moment for Muslims. It marks the beginning of a month filled with fasting, worship, reflection, and generosity.</p>
+      <p>Here are some beautiful first-day Ramadan messages.</p>
+      <ol start="101">
+        <li>Happy first day of Ramadan! May Allah bless you with strength, patience, and happiness.</li>
+        <li>May the beginning of Ramadan bring new hope and endless opportunities for good deeds.</li>
+        <li>Wishing you a beautiful first fast and a month full of accepted prayers.</li>
+        <li>May Allah make this Ramadan easier, more meaningful, and more rewarding for you.</li>
+        <li>Welcome Ramadan! May this blessed month fill our hearts with faith and gratitude.</li>
+      </ol>
+
+      <h2 id="make-ramadan-wishes-meaningful">14. How to Make Your Ramadan Wishes More Meaningful</h2>
+      <p>Sending Ramadan Mubarak wishes is a simple way to spread happiness, but adding a personal touch can make your message even more special.</p>
+      <p>Here are a few ways to make your Ramadan greetings more meaningful.</p>
+
+      <h3 id="add-personal-prayer">1. Add a Personal Prayer</h3>
+      <p>Instead of sending only a general greeting, include a special dua for the person. For example, wish them good health, happiness, success, or peace.</p>
+
+      <h3 id="remember-family-friends">2. Remember Your Family and Friends</h3>
+      <p>Take a few minutes to send Ramadan messages to parents, siblings, friends, and relatives. A thoughtful message can make someone feel remembered and appreciated.</p>
+
+      <h3 id="share-messages-social-media">3. Share Messages on Social Media</h3>
+      <p>Post meaningful Ramadan quotes and greetings on WhatsApp, Facebook, and Instagram. You can also share beautiful Ramadan images with your messages.</p>
+
+      <h3 id="send-thoughtful-gift">4. Send a Thoughtful Gift</h3>
+      <p>Consider sending dates, sweets, flowers, or a personalized gift to someone special. A small gesture can make Ramadan even more memorable.</p>
+
+      <h3 id="practice-kindness-generosity">5. Practice Kindness and Generosity</h3>
+      <p>Ramadan is a time to help others. Support people in need, share food, donate to charity, and offer kindness whenever possible.</p>
+
+      <h2 id="conclusion">Conclusion</h2>
+      <p>Ramadan is a special opportunity to strengthen our faith, practice kindness, and build stronger relationships with the people around us. Sharing thoughtful Ramadan Mubarak wishes, meaningful messages, and sincere <b><a href="/dua-collection">duas</a></b> is a beautiful way to spread happiness and remind our loved ones that they are in our prayers.</p>
+      <p>Whether you choose a short Ramadan greeting, an inspirational Islamic quote, or a heartfelt prayer, remember that the most meaningful messages come from a sincere heart.</p>
+      <p>May Allah accept our fasting, forgive our shortcomings, answer our duas, and bless our families with peace, happiness, and good health.</p>
+      <p><strong>Ramadan Mubarak to everyone celebrating!</strong></p>
+    `,
+    author: "AlMuslims Editorial Team",
+    authorImg: "/favicon.png",
+    authorRole: "Islamic Knowledge Team",
+    isVerified: true,
+    date: "2026-12-12",
+    displayDate: "December 12, 2026",
+    readTime: "10 min read",
+    level: "Beginner",
+    isFeatured: false,
+    topics: ["Ramadan", "Ramadan Wishes", "Ramadan Duas", "Islamic Greetings"],
+    tableOfContents: [
+      { title: "1. Best Ramadan Mubarak Wishes", id: "best-ramadan-mubarak-wishes" },
+      { title: "2. Short Ramadan Mubarak Wishes", id: "short-ramadan-mubarak-wishes" },
+      { title: "3. Heartfelt Ramadan Wishes for Family", id: "heartfelt-ramadan-wishes-family" },
+      { title: "4. Ramadan Wishes for Friends", id: "ramadan-wishes-friends" },
+      { title: "5. Ramadan Kareem Messages", id: "ramadan-kareem-messages-greetings" },
+      { title: "6. Islamic Ramadan Wishes and Quotes", id: "islamic-ramadan-wishes-quotes" },
+      { title: "7. Beautiful Ramadan Duas", id: "beautiful-ramadan-duas-blessings" },
+      { title: "8. Wishes for Husband and Wife", id: "ramadan-wishes-husband-wife" },
+      { title: "9. Ramadan Messages for Parents", id: "ramadan-messages-parents" },
+      { title: "10. Messages for Colleagues", id: "ramadan-messages-colleagues" },
+      { title: "11. Inspirational Ramadan Quotes", id: "inspirational-ramadan-quotes" },
+      { title: "12. Wishes for WhatsApp & Social Media", id: "ramadan-wishes-whatsapp-social-media" },
+      { title: "13. First Day of Ramadan Wishes", id: "first-day-of-ramadan-wishes" },
+      { title: "14. Make Your Wishes Meaningful", id: "make-ramadan-wishes-meaningful" },
+      { title: "Conclusion", id: "conclusion" }
+    ],
+    faqs: [
+      {
+        q: "What are the best Ramadan Mubarak wishes?",
+        a: "May Allah bless you with peace, happiness, and countless blessings. Ramadan Mubarak!"
+      },
+      {
+        q: "How do you wish someone a happy Ramadan?",
+        a: "You can say \"Ramadan Mubarak\" or \"Ramadan Kareem\" to wish someone a blessed Ramadan."
+      },
+      {
+        q: "What is a short Ramadan message?",
+        a: "\"May Allah accept your prayers and bless you this Ramadan. Ramadan Kareem!\""
+      },
+      {
+        q: "What is the difference between Ramadan Mubarak and Ramadan Kareem?",
+        a: "Ramadan Mubarak means \"Blessed Ramadan,\" while Ramadan Kareem means \"Generous Ramadan.\""
+      },
+      {
+        q: "What dua should I send during Ramadan?",
+        a: "You can share: \"Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni.\" It is a beautiful dua asking Allah for forgiveness."
+      },
+      {
+        q: "What are some beautiful Ramadan wishes for friends?",
+        a: "\"May this Ramadan bring you happiness, strengthen your faith, and fill your life with blessings.\""
+      },
+      {
+        q: "Can I say Ramadan Mubarak to non-Muslims?",
+        a: "Yes. You can respectfully wish non-Muslim friends a peaceful and happy Ramadan."
+      },
+      {
+        q: "What is the best Ramadan greeting for WhatsApp?",
+        a: "\"Ramadan Mubarak! May your home be filled with peace, your heart with faith, and your life with happiness.\""
+      }
+    ]
   }
 
 ];
