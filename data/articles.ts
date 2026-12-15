@@ -2039,6 +2039,588 @@ export const articles: Article[] = [
         a: "Allah encourages His servants to call upon Him in Surah Al-Baqarah 2:186. Muslims should make dua with sincerity, faith, and patience."
       }
     ]
+  },
+
+  // ─── QURAN ───
+
+  {
+    id: "8",
+    slug: "benefits-and-lessons-of-surah-al-kahf",
+    title: "Surah Al-Kahf: Importance, Benefits, Lessons and Friday Recitation",
+    metaTitle: "Surah Al-Kahf: Importance, Benefits, Lessons and Friday Recitation",
+    metaDescription: "Discover the importance of Surah Al-Kahf, its benefits, Friday recitation, four major stories, lessons, and authentic Hadith references.",
+    category: "Quran",
+    categoryId: "quran",
+    image: "/blogs/Quran/benefits-and-lessons-of-surah-al-kahf.jpg",
+    noindex: true,
+    excerpt: "Surah Al-Kahf is one of the most meaningful chapters of the Holy Quran. Discover its importance, authentic benefits, Friday recitation guidance, four major stories, practical lessons, and Hadith references.",
+    content: `
+      <p>Surah Al-Kahf is one of the most meaningful chapters of the Holy Quran. It teaches Muslims how to remain firm in faith, stay patient during difficult situations, avoid the temptations of worldly life, and trust Allah's wisdom. Its stories provide valuable guidance for people facing challenges related to faith, wealth, knowledge, and power.</p>
+      <p>Many Muslims make a habit of reciting Surah Al-Kahf every Friday because of the virtue mentioned in the Hadith. The Surah also contains important guidance about the trials of life and protection from the Fitnah of Dajjal.</p>
+      <p>Before exploring its importance, it is helpful to understand: <b><a href="/quran/what-is-the-quran">What is the Quran?</a></b> The Quran is the final revelation from Allah to Prophet Muhammad صلى الله عليه وسلم, guiding humanity. Surah Al-Kahf is the 18th chapter of this divine Book and offers timeless lessons that Muslims can apply in their daily lives.</p>
+      <p>In this guide, you will learn about the importance of Surah Al-Kahf, its authentic virtues, the best time to recite it, its four major stories, and the lessons it teaches according to the Quran and Sunnah.</p>
+
+      <h2 id="what-is-surah-al-kahf">What Is Surah Al-Kahf?</h2>
+      <p>Surah Al-Kahf is the 18th chapter of the Quran. The word <em>Al-Kahf</em> means "The Cave" in Arabic, referring to the story of the young believers who sought protection inside a cave to preserve their faith.</p>
+      <p>Here are some important facts about Surah Al-Kahf:</p>
+      <ul>
+        <li><strong>Surah number:</strong> 18</li>
+        <li><strong>Total verses:</strong> 110</li>
+        <li><strong>Revelation:</strong> Makkah (Makki)</li>
+        <li><strong>Juz:</strong> 15 and 16</li>
+        <li><strong>Main theme:</strong> Faith, patience, knowledge, humility, and the trials of worldly life</li>
+      </ul>
+      <p>The Surah describes several events that demonstrate how Allah protects His servants and guides those who sincerely seek the truth.</p>
+      <p>It also reminds believers that worldly possessions, knowledge, and authority are temporary blessings and should never lead to arrogance or forgetfulness of Allah.</p>
+
+      <h2 id="importance-of-surah-al-kahf">Importance of Surah Al-Kahf in Islam</h2>
+      <p>Surah Al-Kahf holds an important place in Islamic teachings because it discusses the challenges that can affect a person's faith. Its stories explain how believers should respond to different trials while remaining connected to Allah.</p>
+
+      <h3 id="remain-firm-in-faith">1. It teaches Muslims to remain firm in faith</h3>
+      <p>The story of the Companions of the Cave demonstrates the importance of protecting one's belief, even when facing pressure from society.</p>
+      <p>The young believers chose to leave their surroundings rather than abandon their faith. Their story teaches Muslims that pleasing Allah should remain more important than seeking approval from people.</p>
+
+      <h3 id="worldly-life-is-temporary">2. It reminds us that worldly life is temporary</h3>
+      <p>Allah explains that the beauty and possessions of this world are a test for humanity.</p>
+      <p><strong>Quran — Surah Al-Kahf (18:7):</strong></p>
+      <blockquote>"Indeed, We have made whatever is on earth an adornment for it, to test them as to which of them is best in deeds."</blockquote>
+      <p>This verse reminds believers that wealth, beauty, status, and other worldly attractions do not last forever. What matters most is sincere faith and righteous action.</p>
+
+      <h3 id="patience-and-trust-in-allah">3. It teaches patience and trust in Allah</h3>
+      <p>The story of Prophet Musa (Moses) عليه السلام and Al-Khidr highlights the importance of patience when people cannot immediately understand the wisdom behind certain events.</p>
+      <p>Sometimes, a situation may appear difficult or unfair, but Allah knows what is hidden from human understanding.</p>
+
+      <h3 id="warns-against-arrogance">4. It warns against arrogance</h3>
+      <p>The story of the man with two gardens teaches that wealth should never make a person arrogant or ungrateful.</p>
+      <p>A Muslim should recognize that every blessing comes from Allah and should use it responsibly.</p>
+
+      <h2 id="authentic-benefits-surah-al-kahf">Authentic Benefits of Reading Surah Al-Kahf</h2>
+      <p>Muslims are encouraged to recite the Quran regularly, reflect on its meanings, and follow its guidance. Surah Al-Kahf has particular virtues mentioned in the Hadith literature.</p>
+
+      <h3 id="light-between-two-fridays">1. A light between two Fridays</h3>
+      <p>One well-known narration reports that whoever recites Surah Al-Kahf on Friday will receive a light between the two Fridays.</p>
+      <p>The narration is reported from Abu Sa'id Al-Khudri رضي الله عنه and is found in the hadith collections of Al-Hakim and Al-Bayhaqi. A number of hadith scholars, including Al-Albani, graded the report as authentic or acceptable.</p>
+      <p>This virtue encourages Muslims to make Quran recitation a regular part of their Friday routine.</p>
+      <p><strong>Reference:</strong> Al-Mustadrak of Al-Hakim; Al-Bayhaqi; Sahih al-Targhib wa al-Tarhib 736.</p>
+
+      <h3 id="protection-from-fitnah-of-dajjal">2. Protection from the Fitnah of Dajjal</h3>
+      <p>One of the established virtues of Surah Al-Kahf is the protection associated with memorizing its first ten verses.</p>
+      <p>Prophet Muhammad صلى الله عليه وسلم said:</p>
+      <blockquote>"Whoever memorizes ten verses from the beginning of Surah Al-Kahf will be protected from the Dajjal."</blockquote>
+      <p><strong>Reference:</strong> Sahih Muslim 809a.</p>
+      <p>This authentic narration highlights the importance of learning and memorizing the opening verses of the Surah.</p>
+      <p>Another narration mentions the last ten verses of Surah Al-Kahf in connection with protection from Dajjal. It is also reported in Sahih Muslim.</p>
+      <p><strong>Practical tip:</strong> Try to memorize the first ten verses gradually. Read their translation and understand their message instead of focusing only on memorization.</p>
+
+      <h3 id="reflect-on-quranic-guidance">3. An opportunity to reflect on Quranic guidance</h3>
+      <p>Reciting Surah Al-Kahf gives Muslims an opportunity to reflect on faith, patience, gratitude, and the temporary nature of worldly life.</p>
+      <p>Although these are lessons from the Surah rather than separate promised rewards, applying them can help believers improve their character and strengthen their relationship with Allah.</p>
+
+      <h2 id="when-to-read-surah-al-kahf-friday">When Should You Read Surah Al-Kahf on Friday?</h2>
+      <p>Muslims can recite Surah Al-Kahf during the night or day of Jumu'ah.</p>
+      <p>The Islamic Friday begins at sunset on Thursday and ends at sunset on Friday. Therefore, the recommended period for recitation extends from Thursday evening until Friday sunset.</p>
+      <p>You do not have to wait until after Fajr or until the time of Jumu'ah prayer. You can choose a convenient time within this period.</p>
+
+      <h3 id="read-on-thursday-night">Can You Read Surah Al-Kahf on Thursday Night?</h3>
+      <p>Yes. Thursday night after Maghrib is included in the Islamic night of Friday.</p>
+      <p>You may recite the Surah after Maghrib on Thursday or at any convenient time on Friday before sunset.</p>
+
+      <h3 id="read-after-friday-prayer">Can You Read Surah Al-Kahf After Friday Prayer?</h3>
+      <p>Yes. If you have not recited it before Jumu'ah prayer, you can still read it afterward, provided it is before sunset.</p>
+      <p>The important thing is to make time for its recitation during the recommended period.</p>
+
+      <h2 id="four-major-stories-surah-al-kahf">Four Major Stories in Surah Al-Kahf and Their Lessons</h2>
+      <p>One of the most distinctive features of Surah Al-Kahf is its collection of stories. Each story highlights a different type of test that people may experience in life.</p>
+
+      <h3 id="companions-of-the-cave">1. The Companions of the Cave — The Trial of Faith</h3>
+      <p><strong>Quran reference:</strong> Surah Al-Kahf (18:9–26)</p>
+      <p>The first major story describes a group of young believers who lived in a society where their faith was under pressure.</p>
+      <p>They refused to abandon their belief in Allah and sought refuge in a cave. Allah caused them to sleep for many years and later awakened them as a sign of His power.</p>
+      <p>Their story teaches several important lessons:</p>
+      <ul>
+        <li>Protect your faith during difficult circumstances.</li>
+        <li>Stay connected with righteous people.</li>
+        <li>Trust Allah when facing uncertainty.</li>
+        <li>Remember that Allah has complete power over life and death.</li>
+      </ul>
+      <p>Their beautiful supplication is mentioned in verse 10:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا</p>
+      <p><strong>Transliteration:</strong></p>
+      <p>Rabbana atina min ladunka rahmatan wa hayyi' lana min amrina rashada.</p>
+      <p><strong>Meaning:</strong></p>
+      <blockquote>"Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance."</blockquote>
+      <p>This Quranic dua teaches believers to ask Allah for mercy, guidance, and help when facing difficult situations.</p>
+
+      <h3 id="owner-of-two-gardens">2. The Owner of Two Gardens — The Trial of Wealth</h3>
+      <p><strong>Quran reference:</strong> Surah Al-Kahf (18:32–44)</p>
+      <p>The second story describes two men, one of whom was blessed with two beautiful gardens.</p>
+      <p>However, the wealthy man became arrogant and believed that his possessions would remain with him forever. His companion reminded him to be grateful to Allah and recognize the source of his blessings.</p>
+      <p>Eventually, his gardens were destroyed, demonstrating how quickly worldly possessions can disappear.</p>
+      <p><strong>Important lessons:</strong></p>
+      <ul>
+        <li>Wealth is a blessing and a test from Allah.</li>
+        <li>Never become arrogant because of material success.</li>
+        <li>Always express gratitude for what Allah provides.</li>
+        <li>Remember that worldly possessions cannot guarantee eternal happiness.</li>
+      </ul>
+      <p>This story encourages Muslims to use their wealth responsibly and remain humble regardless of their financial position.</p>
+
+      <h3 id="prophet-musa-and-al-khidr">3. Prophet Musa and Al-Khidr — The Trial of Knowledge</h3>
+      <p><strong>Quran reference:</strong> Surah Al-Kahf (18:60–82)</p>
+      <p>This story describes Prophet Musa عليه السلام travelling to meet a servant of Allah who had been granted special knowledge.</p>
+      <p>During their journey, Al-Khidr performed three actions that Musa initially found difficult to understand:</p>
+      <ul>
+        <li>He damaged a boat belonging to poor people.</li>
+        <li>He took the life of a young boy.</li>
+        <li>He repaired a wall in a town where the people had refused to offer hospitality.</li>
+      </ul>
+      <p>Al-Khidr later explained the wisdom behind these events. What appeared harmful or confusing at first had reasons connected to Allah's knowledge and wisdom.</p>
+      <p><strong>Important lessons:</strong></p>
+      <ul>
+        <li>Human knowledge is limited.</li>
+        <li>Patience is essential when seeking knowledge.</li>
+        <li>Not every situation can be understood immediately.</li>
+        <li>Allah knows what people cannot see or understand.</li>
+      </ul>
+      <p>This story reminds Muslims to remain humble and avoid assuming that they understand every situation completely.</p>
+
+      <h3 id="dhul-qarnayn-trial-of-power">4. Dhul-Qarnayn — The Trial of Power</h3>
+      <p><strong>Quran reference:</strong> Surah Al-Kahf (18:83–98)</p>
+      <p>The fourth major story describes Dhul-Qarnayn, a powerful ruler who travelled to different regions and used his authority to establish justice.</p>
+      <p>When he encountered a community troubled by the corruption of Ya'juj and Ma'juj (Gog and Magog), he helped them construct a barrier to protect themselves.</p>
+      <p>Despite his strength and achievements, Dhul-Qarnayn recognized that his success was made possible by Allah's mercy.</p>
+      <p><strong>Important lessons:</strong></p>
+      <ul>
+        <li>Power should be used to help people.</li>
+        <li>Leadership requires justice and responsibility.</li>
+        <li>Success should increase gratitude, not arrogance.</li>
+        <li>Every achievement depends on Allah's permission.</li>
+      </ul>
+      <p>This story teaches Muslims that true leadership is based on justice, humility, and service to others.</p>
+
+      <h2 id="main-lessons-surah-al-kahf">What Are the Main Lessons of Surah Al-Kahf?</h2>
+      <p>The stories in Surah Al-Kahf are not simply historical accounts. They provide practical guidance for dealing with challenges in everyday life.</p>
+      <p>Here are some of the most important lessons:</p>
+
+      <h3 id="lesson-protect-your-faith">1. Protect your faith</h3>
+      <p>The Companions of the Cave show that faith should remain a priority, even when society creates pressure to compromise religious beliefs.</p>
+
+      <h3 id="lesson-be-grateful">2. Be grateful for your blessings</h3>
+      <p>The story of the two gardens reminds believers that wealth and possessions are temporary. Gratitude helps protect the heart from arrogance.</p>
+
+      <h3 id="lesson-remain-patient">3. Remain patient when seeking knowledge</h3>
+      <p>The journey of Musa and Al-Khidr teaches that gaining knowledge requires humility, patience, and a willingness to learn.</p>
+
+      <h3 id="lesson-use-power-responsibly">4. Use power responsibly</h3>
+      <p>Dhul-Qarnayn's story demonstrates that authority should be used for justice and the protection of others rather than personal pride.</p>
+
+      <h3 id="lesson-remember-hereafter">5. Remember the Hereafter</h3>
+      <p>Surah Al-Kahf repeatedly reminds believers that worldly life will come to an end. Muslims should prepare for the Hereafter through faith and righteous deeds.</p>
+
+      <h2 id="first-or-last-ten-verses">Should You Memorize the First or Last Ten Verses of Surah Al-Kahf?</h2>
+      <p>Both the first and last ten verses are mentioned in narrations concerning protection from the Fitnah of Dajjal.</p>
+      <p>In Sahih Muslim 809a, the Prophet صلى الله عليه وسلم specifically mentioned memorizing the first ten verses of Surah Al-Kahf.</p>
+      <p>Another narration in Sahih Muslim mentions the last ten verses.</p>
+      <p>For this reason, Muslims can make an effort to memorize both sections.</p>
+
+      <h3 id="how-to-memorize-easily">How to Memorize These Verses Easily</h3>
+      <p>You can follow these simple steps:</p>
+      <ol>
+        <li>Start by memorizing two verses each day.</li>
+        <li>Listen to a reliable Quran reciter.</li>
+        <li>Read the Arabic text carefully.</li>
+        <li>Understand the meaning through a reliable translation.</li>
+        <li>Repeat previously memorized verses every day.</li>
+        <li>Ask Allah to make memorization easy for you.</li>
+      </ol>
+      <p>Consistency is more important than trying to memorize everything in a single day.</p>
+
+      <h2 id="friday-routine-surah-al-kahf">How to Make Surah Al-Kahf Part of Your Friday Routine</h2>
+      <p>Making Quran recitation a regular habit can help Muslims stay connected with Allah throughout the week.</p>
+      <p>Here are some simple ways to include Surah Al-Kahf in your Friday routine:</p>
+      <ul>
+        <li>Choose a convenient time between Thursday sunset and Friday sunset.</li>
+        <li>Read the Surah in Arabic.</li>
+        <li>Follow along with an authentic English or Urdu translation.</li>
+        <li>Reflect on the four major stories.</li>
+        <li>Memorize the first ten verses gradually.</li>
+        <li>Encourage your family to develop a regular Quran-reading habit.</li>
+      </ul>
+      <p>If you cannot complete the Surah at once, you can divide your recitation into smaller portions within the recommended time.</p>
+
+      <h2 id="conclusion">Conclusion</h2>
+      <p>Surah Al-Kahf provides valuable guidance about the trials of faith, wealth, knowledge, and power. Its stories teach Muslims to remain patient, grateful, humble, and connected with Allah.</p>
+      <p>The Sunnah also encourages its recitation on Friday, while authentic narrations in Sahih Muslim highlight the importance of memorizing its opening or closing ten verses in connection with protection from Dajjal.</p>
+      <p>Try to make <b><a href="/holy-quran/surah-al-kahf">Surah Al-Kahf</a></b> part of your weekly routine. Read it with understanding, reflect on its lessons, and apply its guidance in your daily life. May Allah help us understand the Quran, follow its teachings, and remain firm in our faith. Ameen.</p>
+    `,
+    author: "AlMuslims Editorial Team",
+    authorImg: "/favicon.png",
+    authorRole: "Islamic Knowledge Team",
+    isVerified: true,
+    date: "2026-12-16",
+    displayDate: "December 16, 2026",
+    readTime: "10 min read",
+    level: "Beginner",
+    isFeatured: false,
+    topics: ["Surah Al-Kahf", "Quran", "Friday", "Stories"],
+    tableOfContents: [
+      { title: "What Is Surah Al-Kahf?", id: "what-is-surah-al-kahf" },
+      { title: "Importance of Surah Al-Kahf in Islam", id: "importance-of-surah-al-kahf" },
+      { title: "Authentic Benefits of Reading Surah Al-Kahf", id: "authentic-benefits-surah-al-kahf" },
+      { title: "When Should You Read Surah Al-Kahf on Friday?", id: "when-to-read-surah-al-kahf-friday" },
+      { title: "Four Major Stories in Surah Al-Kahf", id: "four-major-stories-surah-al-kahf" },
+      { title: "Main Lessons of Surah Al-Kahf", id: "main-lessons-surah-al-kahf" },
+      { title: "First or Last Ten Verses?", id: "first-or-last-ten-verses" },
+      { title: "Make Surah Al-Kahf Part of Your Friday Routine", id: "friday-routine-surah-al-kahf" },
+      { title: "Conclusion", id: "conclusion" }
+    ],
+    faqs: [
+      {
+        q: "What is Surah Al-Kahf about?",
+        a: "Surah Al-Kahf discusses faith, wealth, knowledge, power, patience, and the temporary nature of worldly life through several important stories."
+      },
+      {
+        q: "Why do Muslims read Surah Al-Kahf on Friday?",
+        a: "A narration reports that whoever recites Surah Al-Kahf on Friday will have a light between the two Fridays. This narration has been graded authentic or acceptable by a number of scholars."
+      },
+      {
+        q: "When should I read Surah Al-Kahf on Friday?",
+        a: "You can recite it from Thursday sunset until Friday sunset. Both the night and day of Friday are included."
+      },
+      {
+        q: "How many verses are in Surah Al-Kahf?",
+        a: "Surah Al-Kahf contains 110 verses and is the 18th chapter of the Quran."
+      },
+      {
+        q: "Which verses of Surah Al-Kahf protect against Dajjal?",
+        a: "The first ten verses are mentioned in Sahih Muslim 809a. Another narration in Sahih Muslim mentions the last ten verses."
+      },
+      {
+        q: "Can I read Surah Al-Kahf from my phone?",
+        a: "Yes. You can read the Quran using a phone or another digital device. Make sure you recite accurately and give attention to its meaning."
+      },
+      {
+        q: "Is Surah Al-Kahf Makki or Madani?",
+        a: "Surah Al-Kahf is a Makki Surah, meaning it was revealed before the Prophet Muhammad صلى الله عليه وسلم migrated from Makkah to Madinah."
+      }
+    ]
+  },
+
+  // ─── WISHES ───
+
+  {
+    id: "9",
+    slug: "umrah-mubarak-wishes",
+    title: "100+ Umrah Mubarak Wishes, Messages and Duas in English and Urdu",
+    metaTitle: "100+ Umrah Mubarak Wishes, Messages & Duas in English and Urdu",
+    metaDescription: "Explore 100+ beautiful Umrah Mubarak wishes, heartfelt messages and Islamic duas in English and Urdu for friends, family and loved ones.",
+    category: "Wishes",
+    categoryId: "wishes",
+    image: "/blogs/Wishes/umrah-mubarak-wishes.webp",
+    noindex: true,
+    excerpt: "Umrah is a beautiful act of worship that allows Muslims to visit the Sacred House of Allah. Explore 100+ Umrah Mubarak wishes, heartfelt messages, Urdu greetings, and authentic Islamic duas in English and Arabic.",
+    content: `
+      <p>Umrah is a beautiful act of worship that allows Muslims to visit the Sacred House of Allah, perform important religious rituals, and seek his forgiveness and mercy. When someone in your family, among your friends, or in your community performs Umrah, sharing an Umrah Mubarak message is a thoughtful way to express happiness and make dua for them.</p>
+      <p>Whether you are looking for heartfelt Umrah Mubarak wishes, short WhatsApp messages, Islamic congratulations, or duas for someone returning from Makkah, this collection includes more than 100 messages to help you find the right words.</p>
+
+      <h2 id="what-does-umrah-mubarak-mean">What Does Umrah Mubarak Mean?</h2>
+      <p>The phrase <strong>Umrah Mubarak</strong> is commonly used by Muslims to congratulate someone who is preparing for Umrah, performing it, or has completed the pilgrimage.</p>
+      <p>The word <em>Umrah</em> refers to the minor pilgrimage to Makkah, while <em>Mubarak</em> means blessed. Together, the phrase expresses happiness and good <b><a href="/categories?category=wishes">wishes</a></b> for someone undertaking this act of worship.</p>
+      <p>Muslims may use this occasion to pray that Allah accepts the person's Umrah, forgives their sins, grants them good health, and rewards their sincere efforts.</p>
+      <p>The exact phrase "Umrah Mubarak" is not established as a specific obligatory congratulatory formula in an authentic hadith. It is a customary expression of happiness, and Muslims can also offer general duas in their own words.</p>
+
+      <h2 id="best-umrah-mubarak-wishes-messages">100+ Best Umrah Mubarak Wishes and Messages</h2>
+      <p>Here are 100 beautiful Umrah Mubarak wishes organized into different categories. You can share them with friends, family members, and loved ones through WhatsApp, SMS, or social media.</p>
+
+      <h3 id="heartfelt-umrah-mubarak-wishes">1. Heartfelt Umrah Mubarak Wishes</h3>
+      <ol start="1">
+        <li>Umrah Mubarak! May Allah accept your pilgrimage and fill your heart with peace, faith, and happiness.</li>
+        <li>May Allah accept every prayer you made in the Holy Kaaba. Umrah Mubarak!</li>
+        <li>Congratulations on this beautiful spiritual journey. May Allah grant you forgiveness and countless blessings.</li>
+        <li>May your Umrah bring you closer to Allah and strengthen your faith.</li>
+        <li>May Allah accept your worship, forgive your shortcomings, and bless your life with goodness.</li>
+        <li>Your journey to the House of Allah is truly special. May it become a source of endless blessings.</li>
+        <li>May Allah reward your efforts and accept every sincere dua you made during Umrah.</li>
+        <li>Umrah Mubarak! May this blessed journey bring lasting changes to your heart and character.</li>
+        <li>May Allah fill your life with the spiritual peace you experienced in Makkah and Madinah.</li>
+        <li>May your return from Umrah mark the beginning of a more beautiful and faithful life.</li>
+      </ol>
+
+      <h3 id="short-umrah-mubarak-wishes">2. Short Umrah Mubarak Wishes</h3>
+      <ol start="11">
+        <li>Umrah Mubarak! May Allah accept your worship.</li>
+        <li>May Allah bless your spiritual journey.</li>
+        <li>May your Umrah be accepted. Ameen!</li>
+        <li>Congratulations on completing your Umrah!</li>
+        <li>May Allah forgive your sins and accept your duas.</li>
+        <li>Sending you heartfelt wishes on your blessed journey.</li>
+        <li>May Allah grant you peace and endless blessings.</li>
+        <li>Umrah Mubarak! Keep your heart connected to Allah.</li>
+        <li>May your prayers be accepted and your efforts rewarded.</li>
+        <li>May Allah bless you with a lifetime of faith and happiness.</li>
+      </ol>
+
+      <h3 id="islamic-umrah-mubarak-wishes">3. Islamic Umrah Mubarak Wishes</h3>
+      <ol start="21">
+        <li>May Allah make your Umrah a means of forgiveness, guidance, and spiritual growth.</li>
+        <li>May the memories of the Holy Kaaba remain in your heart and inspire you to follow the path of Islam.</li>
+        <li>May Allah accept your tawaf, Sa'i, prayers, and every act of worship.</li>
+        <li>May your journey bring you closer to the mercy and guidance of Allah.</li>
+        <li>May Allah grant you the opportunity to visit His Sacred House again and again.</li>
+        <li>May your heart remain filled with the love of Allah long after your journey ends.</li>
+        <li>May Allah accept your worship and make you among those who remain steadfast in faith.</li>
+        <li>May this blessed experience inspire you to become a better Muslim.</li>
+        <li>May Allah grant you a life filled with sincere worship and righteous deeds.</li>
+        <li>Umrah Mubarak! May Allah bless you in this world and the Hereafter.</li>
+      </ol>
+
+      <h3 id="umrah-wishes-for-parents">4. Umrah Mubarak Wishes for Parents</h3>
+      <ol start="31">
+        <li>Umrah Mubarak, dear parents! May Allah accept your worship and reward you with the best blessings.</li>
+        <li>May Allah protect you throughout your journey and accept every dua you make.</li>
+        <li>I feel blessed to see you visiting the House of Allah. May He grant you good health and a life filled with faith.</li>
+        <li>May Allah forgive your sins, accept your Umrah, and bless you with peace in this world and the Hereafter.</li>
+        <li>May Allah invite you to His Sacred House many more times. Umrah Mubarak!</li>
+      </ol>
+
+      <h3 id="umrah-wishes-for-mother">5. Umrah Mubarak Wishes for Mother</h3>
+      <ol start="36">
+        <li>Umrah Mubarak, Mom! May Allah accept your prayers and fill your heart with peace.</li>
+        <li>May Allah bless you with good health and accept every moment of your worship.</li>
+        <li>May your journey be filled with mercy, forgiveness, and beautiful memories.</li>
+        <li>May Allah reward your love, patience, and sincere duas.</li>
+        <li>I pray that Allah grants you another opportunity to visit Makkah. Ameen!</li>
+      </ol>
+
+      <h3 id="umrah-wishes-for-father">6. Umrah Mubarak Wishes for Father</h3>
+      <ol start="41">
+        <li>Umrah Mubarak, Dad! May Allah accept your pilgrimage and bless you with lasting happiness.</li>
+        <li>May Allah protect you and grant you strength, health, and peace.</li>
+        <li>May every step of your journey bring you closer to Allah.</li>
+        <li>May Allah forgive your sins and reward your sincere efforts.</li>
+        <li>May your duas be accepted and your heart remain connected to Allah.</li>
+      </ol>
+
+      <h3 id="umrah-wishes-for-friends">7. Umrah Mubarak Wishes for Friends</h3>
+      <ol start="46">
+        <li>Umrah Mubarak, my dear friend! May Allah accept your worship and bless your life.</li>
+        <li>I am so happy for you. May Allah make this journey a source of guidance and forgiveness.</li>
+        <li>May your duas be accepted and your heart filled with peace.</li>
+        <li>May Allah grant you the opportunity to visit His Sacred House again.</li>
+        <li>May this spiritual journey strengthen your faith and bring happiness to your life.</li>
+      </ol>
+
+      <h3 id="umrah-wishes-brother-sister">8. Umrah Mubarak Wishes for Brother and Sister</h3>
+      <ol start="51">
+        <li>Umrah Mubarak! May Allah accept your Umrah and bless you with endless happiness.</li>
+        <li>May Allah protect you throughout your journey and accept your sincere duas.</li>
+        <li>May this blessed experience bring you closer to Allah.</li>
+        <li>May Allah grant you forgiveness, guidance, and success in every part of your life.</li>
+        <li>I pray that Allah gives you many more opportunities to visit Makkah and Madinah.</li>
+      </ol>
+
+      <h3 id="umrah-wishes-husband-wife">9. Umrah Mubarak Wishes for Husband and Wife</h3>
+      <ol start="56">
+        <li>Umrah Mubarak! May Allah accept our worship and strengthen our faith.</li>
+        <li>May Allah bless our journey with peace, patience, and countless rewards.</li>
+        <li>May our duas bring goodness to our family and help us grow closer to Allah.</li>
+        <li>May Allah grant us the opportunity to perform Umrah together again.</li>
+        <li>May our love for Allah remain the strongest bond in our lives.</li>
+      </ol>
+
+      <h3 id="umrah-wishes-going-to-umrah">10. Umrah Mubarak Wishes for Someone Going to Umrah</h3>
+      <ol start="61">
+        <li>May Allah make your journey easy and protect you at every step.</li>
+        <li>May Allah grant you a safe journey and accept your worship.</li>
+        <li>May you perform every ritual with ease and sincerity.</li>
+        <li>May Allah bless your time in Makkah and Madinah with peace and happiness.</li>
+        <li>May your journey be filled with faith, patience, and beautiful memories.</li>
+        <li>May Allah accept your intention and make your pilgrimage spiritually rewarding.</li>
+        <li>May you return home safely with a heart full of gratitude.</li>
+        <li>May Allah allow you to make sincere duas at His Sacred House.</li>
+        <li>May every moment of your journey bring you closer to your Creator.</li>
+        <li>Wishing you a blessed Umrah. May Allah accept it from you. Ameen!</li>
+      </ol>
+
+      <h3 id="umrah-wishes-returning-home">11. Umrah Mubarak Wishes for Someone Returning Home</h3>
+      <ol start="71">
+        <li>Welcome back! May Allah accept your Umrah and bless you with lasting peace.</li>
+        <li>May Allah accept every prayer you made in Makkah and Madinah.</li>
+        <li>Your spiritual journey is a beautiful blessing. May Allah keep you steadfast in faith.</li>
+        <li>May Allah forgive your sins and grant you the opportunity to visit His Sacred House again.</li>
+        <li>Welcome home! May the blessings of your journey remain with you throughout your life.</li>
+        <li>May Allah accept your worship and make you among His righteous servants.</li>
+        <li>I pray that your return marks the beginning of a stronger connection with Allah.</li>
+        <li>May Allah keep your heart attached to His remembrance and worship.</li>
+        <li>May the beautiful memories of your Umrah inspire you to continue doing good deeds.</li>
+        <li>Welcome back from your blessed journey. May Allah accept your efforts and duas.</li>
+      </ol>
+
+      <h3 id="umrah-mubarak-wishes-in-urdu">12. Umrah Mubarak Wishes in Urdu</h3>
+      <ol start="81" dir="rtl" class="text-right font-arabic leading-loose" style="padding-left: 0; padding-right: 1.5rem;">
+        <li>عمرہ مبارک! اللہ تعالیٰ آپ کا عمرہ قبول فرمائے اور آپ کی دعاؤں کو شرفِ قبولیت عطا فرمائے۔</li>
+        <li>اللہ تعالیٰ آپ کے سفر کو آسان بنائے اور آپ کو اپنی رحمتوں اور برکتوں سے نوازے۔</li>
+        <li>دعا ہے کہ اللہ تعالیٰ آپ کے تمام گناہوں کو معاف فرمائے اور آپ کو نیک زندگی عطا کرے۔</li>
+        <li>اللہ پاک آپ کی حاضری قبول فرمائے اور دوبارہ اپنے گھر کی زیارت نصیب فرمائے۔</li>
+        <li>عمرہ مبارک! اللہ تعالیٰ آپ کے دل کو ایمان کے نور سے روشن رکھے۔</li>
+        <li>اللہ تعالیٰ آپ کی عبادات، طواف اور سعی کو قبول فرمائے۔ آمین۔</li>
+        <li>دعا ہے کہ یہ مبارک سفر آپ کی زندگی میں خیر، سکون اور ہدایت کا ذریعہ بنے۔</li>
+        <li>اللہ تعالیٰ آپ کو صحت و سلامتی کے ساتھ گھر واپس پہنچائے۔</li>
+        <li>اللہ پاک آپ کی ہر جائز دعا قبول فرمائے اور آپ کو دنیا و آخرت کی کامیابیاں عطا کرے۔</li>
+        <li>عمرہ مبارک! اللہ تعالیٰ آپ کو بار بار مکہ مکرمہ اور مدینہ منورہ کی حاضری نصیب فرمائے۔</li>
+      </ol>
+
+      <h3 id="more-umrah-mubarak-messages">13. More Beautiful Umrah Mubarak Messages</h3>
+      <ol start="91">
+        <li>May Allah accept your Umrah and make your faith stronger with every passing day.</li>
+        <li>May your visit to the Sacred House become a beautiful memory that inspires you throughout your life.</li>
+        <li>May Allah grant you forgiveness, patience, and guidance on every step of your journey.</li>
+        <li>May your heart always find comfort in remembering Allah.</li>
+        <li>May Allah bless your family and accept the duas you made for your loved ones.</li>
+        <li>May your sincere worship bring you closer to the mercy of Allah.</li>
+        <li>May Allah grant you peace in your heart and blessings in your home.</li>
+        <li>May this Umrah inspire you to live with kindness, gratitude, and righteousness.</li>
+        <li>May Allah accept your good deeds and guide you towards what pleases Him.</li>
+        <li>Umrah Mubarak! May Allah accept your pilgrimage, forgive your sins, and grant you a beautiful life filled with faith.</li>
+      </ol>
+
+      <h2 id="umrah-wishes-arabic-english">Umrah Mubarak Wishes in Arabic with English Meaning</h2>
+      <p>You can also share simple Arabic duas with someone who has performed Umrah. These are general supplications and good wishes, not a fixed set of congratulatory words specifically prescribed for Umrah.</p>
+
+      <h3 id="arabic-accept-worship">1. May Allah Accept Your Worship</h3>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">تَقَبَّلَ اللَّهُ مِنْكَ</p>
+      <p><strong>Transliteration:</strong> Taqabbalallahu mink.</p>
+      <p><strong>Meaning:</strong> May Allah accept it from you.</p>
+
+      <h3 id="arabic-forgive-mercy">2. May Allah Forgive You and Have Mercy on You</h3>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">غَفَرَ اللَّهُ لَكَ وَرَحِمَكَ</p>
+      <p><strong>Transliteration:</strong> Ghafarallahu laka wa rahimak.</p>
+      <p><strong>Meaning:</strong> May Allah forgive you and have mercy on you.</p>
+
+      <h3 id="arabic-grant-blessings">3. May Allah Grant You Blessings</h3>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">بَارَكَ اللَّهُ فِيكَ</p>
+      <p><strong>Transliteration:</strong> Barakallahu feek.</p>
+      <p><strong>Meaning:</strong> May Allah bless you.</p>
+
+      <h3 id="arabic-make-journey-easy">4. May Allah Make Your Journey Easy</h3>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">يَسَّرَ اللَّهُ أَمْرَكَ</p>
+      <p><strong>Transliteration:</strong> Yassara Allahu amrak.</p>
+      <p><strong>Meaning:</strong> May Allah make your affairs easy.</p>
+
+      <h3 id="arabic-invite-again">5. May Allah Invite You Again</h3>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">رَزَقَكَ اللَّهُ زِيَارَةَ بَيْتِهِ مَرَّةً أُخْرَى</p>
+      <p><strong>Transliteration:</strong> Razaqakallahu ziyārata baytihi marratan ukhra.</p>
+      <p><strong>Meaning:</strong> May Allah grant you another visit to His House.</p>
+      <p>These are general Arabic expressions of dua. They should not be presented as specific prophetic formulas for congratulating someone after Umrah.</p>
+
+      <h2 id="duas-for-someone-performing-umrah">Duas for Someone Performing Umrah</h2>
+      <p>Making dua for someone performing Umrah is a meaningful way to show care and goodwill. You can ask Allah to accept their worship, make their journey easy, and grant them forgiveness.</p>
+      <p>The Quran teaches Muslims to complete Hajj and Umrah sincerely for Allah.</p>
+      <p>Allah says:</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ</p>
+      <p><strong>Translation:</strong></p>
+      <blockquote>"And complete the Hajj and Umrah for Allah."</blockquote>
+      <p><strong>Reference:</strong> Surah Al-Baqarah 2:196.</p>
+      <p>Here are some general duas you can make for someone performing Umrah:</p>
+      <ul>
+        <li>O Allah, accept their Umrah and reward their sincere efforts.</li>
+        <li>O Allah, make their journey safe, easy, and full of blessings.</li>
+        <li>O Allah, forgive their sins and grant them Your mercy.</li>
+        <li>O Allah, accept their prayers and grant them what is best for their life and Hereafter.</li>
+        <li>O Allah, allow them to return home safely with renewed faith and a peaceful heart.</li>
+      </ul>
+
+      <h2 id="authentic-hadith-virtue-of-umrah">An Authentic Hadith About the Virtue of Umrah</h2>
+      <p>Abu Hurairah (رضي الله عنه) reported that the Messenger of Allah صلى الله عليه وسلم said:</p>
+      <blockquote>"An Umrah to another Umrah is an expiation for what is between them."</blockquote>
+      <p><strong>Reference:</strong> Sahih Muslim 1349a.</p>
+      <p>This hadith highlights the virtue of performing Umrah and the opportunity Allah gives Muslims to seek forgiveness through worship.</p>
+
+      <h2 id="what-to-say-returning-from-umrah">What to Say to Someone Returning from Umrah?</h2>
+      <p>When someone returns from Umrah, you can welcome them with kind words and make dua for the acceptance of their worship.</p>
+      <p>The Prophet Muhammad صلى الله عليه وسلم used to say a supplication when returning from a journey.</p>
+      <p><strong>Arabic:</strong></p>
+      <p class="text-2xl font-arabic leading-loose text-right">آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ</p>
+      <p><strong>Transliteration:</strong> Āyibūna, tā'ibūna, 'ābidūna, li-rabbinā ḥāmidūn.</p>
+      <p><strong>Meaning:</strong></p>
+      <blockquote>"We return, repenting, worshipping, and praising our Lord."</blockquote>
+      <p><strong>Reference:</strong> Sahih Muslim 1342.</p>
+      <p>This is an authentic travel-return supplication that is relevant when someone comes home from Umrah. It is not necessary to use it as a special congratulatory formula.</p>
+
+      <h2 id="how-to-choose-right-umrah-message">How to Choose the Right Umrah Mubarak Message</h2>
+      <p>The best message depends on your relationship with the person and the occasion.</p>
+      <ul>
+        <li><strong>For parents:</strong> Choose a loving message that includes duas for health, forgiveness, and acceptance.</li>
+        <li><strong>For friends:</strong> Send a short, warm message wishing them a spiritually rewarding journey.</li>
+        <li><strong>For someone leaving for Umrah:</strong> Pray for safe travel and ease in performing the rituals.</li>
+        <li><strong>For someone returning:</strong> Welcome them home and pray that Allah accepts their worship.</li>
+        <li><strong>For social media:</strong> Use a short message such as "Umrah Mubarak! May Allah accept your worship. Ameen."</li>
+      </ul>
+      <p>The most important thing is sincerity. A simple dua from the heart can be more meaningful than a long message.</p>
+
+      <h2 id="conclusion">Conclusion</h2>
+      <p>Umrah is a valuable act of worship and an opportunity for Muslims to seek Allah's forgiveness, mercy, and blessings. Sending Umrah Mubarak wishes is a thoughtful way to congratulate someone and share in their happiness.</p>
+      <p>Whether you choose a short message, a heartfelt wish, or a <b><a href="/dua-collection">dua</a></b> in Arabic or Urdu, make sure your words are sincere and respectful. Most importantly, pray that Allah accepts the person's Umrah and helps them remain steadfast in faith after returning home.</p>
+      <p>May Allah accept every pilgrim's Umrah, forgive their sins, and grant all Muslims the opportunity to visit his sacred House. Ameen.</p>
+    `,
+    author: "AlMuslims Editorial Team",
+    authorImg: "/favicon.png",
+    authorRole: "Islamic Knowledge Team",
+    isVerified: true,
+    date: "2026-12-16",
+    displayDate: "December 16, 2026",
+    readTime: "10 min read",
+    level: "Beginner",
+    isFeatured: false,
+    topics: ["Umrah", "Umrah Wishes", "Urdu Wishes", "Islamic Duas"],
+    tableOfContents: [
+      { title: "What Does Umrah Mubarak Mean?", id: "what-does-umrah-mubarak-mean" },
+      { title: "100+ Best Umrah Mubarak Wishes", id: "best-umrah-mubarak-wishes-messages" },
+      { title: "Umrah Wishes in Urdu", id: "umrah-mubarak-wishes-in-urdu" },
+      { title: "Umrah Wishes in Arabic", id: "umrah-wishes-arabic-english" },
+      { title: "Duas for Someone Performing Umrah", id: "duas-for-someone-performing-umrah" },
+      { title: "Authentic Hadith About Umrah", id: "authentic-hadith-virtue-of-umrah" },
+      { title: "Returning from Umrah", id: "what-to-say-returning-from-umrah" },
+      { title: "Choose the Right Message", id: "how-to-choose-right-umrah-message" },
+      { title: "Conclusion", id: "conclusion" }
+    ],
+    faqs: [
+      {
+        q: "What is the best message for Umrah Mubarak?",
+        a: "A beautiful message is: \"Umrah Mubarak! May Allah accept your worship, forgive your sins, and bless you with peace and happiness.\""
+      },
+      {
+        q: "How do you wish someone before Umrah?",
+        a: "You can say: \"May Allah make your journey easy, protect you, and accept your Umrah. Ameen.\""
+      },
+      {
+        q: "What do you say when someone returns from Umrah?",
+        a: "You can welcome them with kind words and say: \"Welcome back! May Allah accept your Umrah and bless you with lasting guidance.\""
+      },
+      {
+        q: "Is \"Umrah Mubarak\" mentioned in the Quran?",
+        a: "The exact phrase \"Umrah Mubarak\" is not mentioned in the Quran. However, the Quran commands Muslims to perform Hajj and Umrah for Allah in Surah Al-Baqarah 2:196."
+      },
+      {
+        q: "What dua can I make for someone performing Umrah?",
+        a: "You can say: \"May Allah accept your Umrah, forgive your sins, make your journey easy, and grant you His mercy.\""
+      },
+      {
+        q: "Can I send Umrah Mubarak wishes on WhatsApp?",
+        a: "Yes. You can share kind messages, general duas, and Islamic wishes through WhatsApp, SMS, or social media."
+      },
+      {
+        q: "What is the Arabic way to say Umrah Mubarak?",
+        a: "No single Arabic congratulatory formula is established in an authentic hadith. You can say تَقَبَّلَ اللَّهُ مِنْكَ (Taqabbalallahu mink), meaning \"May Allah accept it from you.\""
+      }
+    ]
   }
 
 ];
