@@ -2052,7 +2052,7 @@ export const articles: Article[] = [
     category: "Quran",
     categoryId: "quran",
     image: "/blogs/Quran/benefits-and-lessons-of-surah-al-kahf.jpg",
-    noindex: true,
+    noindex: false,
     excerpt: "Surah Al-Kahf is one of the most meaningful chapters of the Holy Quran. Discover its importance, authentic benefits, Friday recitation guidance, four major stories, practical lessons, and Hadith references.",
     content: `
       <p>Surah Al-Kahf is one of the most meaningful chapters of the Holy Quran. It teaches Muslims how to remain firm in faith, stay patient during difficult situations, avoid the temptations of worldly life, and trust Allah's wisdom. Its stories provide valuable guidance for people facing challenges related to faith, wealth, knowledge, and power.</p>
@@ -2318,7 +2318,7 @@ export const articles: Article[] = [
     category: "Wishes",
     categoryId: "wishes",
     image: "/blogs/Wishes/umrah-mubarak-wishes.webp",
-    noindex: true,
+    noindex: false,
     excerpt: "Umrah is a beautiful act of worship that allows Muslims to visit the Sacred House of Allah. Explore 100+ Umrah Mubarak wishes, heartfelt messages, Urdu greetings, and authentic Islamic duas in English and Arabic.",
     content: `
       <p>Umrah is a beautiful act of worship that allows Muslims to visit the Sacred House of Allah, perform important religious rituals, and seek his forgiveness and mercy. When someone in your family, among your friends, or in your community performs Umrah, sharing an Umrah Mubarak message is a thoughtful way to express happiness and make dua for them.</p>
