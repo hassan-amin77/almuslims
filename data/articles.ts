@@ -2621,6 +2621,293 @@ export const articles: Article[] = [
         a: "No single Arabic congratulatory formula is established in an authentic hadith. You can say تَقَبَّلَ اللَّهُ مِنْكَ (Taqabbalallahu mink), meaning \"May Allah accept it from you.\""
       }
     ]
+  },
+
+  // ─── DUA ───
+
+  {
+    id: "10",
+    slug: "jazakallah-khair-meaning",
+    title: "JazakAllah Khair Meaning in English, Urdu and Arabic: Correct Usage and Replies",
+    metaTitle: "JazakAllah Khair Meaning in English, Urdu and Arabic",
+    metaDescription: "Discover JazakAllah Khair meaning in English, Urdu and Arabic, its correct pronunciation, Islamic significance, Sunnah reference and how to reply.",
+    category: "Dua",
+    categoryId: "dua",
+    image: "/blogs/Dua/jazakallah-khair-meaning.webp",
+    noindex: true,
+    excerpt: "JazakAllah Khair is a commonly used Islamic expression of gratitude that means 'May Allah reward you with goodness.' Explore its meaning in English and Urdu, Arabic spelling, pronunciation, Sunnah reference, and correct replies.",
+    content: `
+      <p>JazakAllah Khair is a commonly used Islamic expression of gratitude. Muslims say it to thank someone while making a beautiful supplication, asking Allah to reward that person with goodness. Unlike an ordinary thank-you, this expression connects appreciation with a prayer for Allah's reward.</p>
+      <p>But what does JazakAllah Khair mean in English and Urdu? How is it written in Arabic, how should it be pronounced, and what is the correct reply?</p>
+      <p>In this guide, we will explore its meaning, Arabic spelling, pronunciation, Islamic significance, correct usage for men and women, and suitable responses, with guidance from the Quran and authentic Sunnah.</p>
+
+      <h2 id="what-does-jazakallah-khair-mean">What Does JazakAllah Khair Mean?</h2>
+      <p>JazakAllah Khair means “May Allah reward you with goodness.”</p>
+      <p>It is an Islamic expression used to thank someone for their kindness, help, support, or good actions. When a Muslim says these words, they are not simply expressing appreciation; they are also asking Allah to reward the other person.</p>
+      <p>This makes the expression meaningful because a person's ability to repay kindness may be limited, but Allah's reward is far greater.</p>
+
+      <h3 id="word-by-word-meaning">JazakAllah Khair Meaning Word by Word</h3>
+      <p>The expression is made up of Arabic words:</p>
+      <div class="overflow-x-auto my-6">
+        <table>
+          <thead>
+            <tr>
+              <th>Arabic word</th>
+              <th>Meaning</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Jaza (جزاء)</td>
+              <td>Reward or recompense</td>
+            </tr>
+            <tr>
+              <td>Ka (كَ)</td>
+              <td>You (masculine singular suffix)</td>
+            </tr>
+            <tr>
+              <td>Allah (الله)</td>
+              <td>Allah</td>
+            </tr>
+            <tr>
+              <td>Khairan (خَيْرًا)</td>
+              <td>Goodness or good</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Together, the expression conveys the meaning: May Allah reward you with goodness.</p>
+      <p>The commonly used spelling is JazakAllah Khair, while the fuller Arabic expression is <em>Jazākallāhu khayran</em>.</p>
+
+      <h2 id="jazakallah-khair-in-arabic">JazakAllah Khair in Arabic</h2>
+      <p>The Arabic expression is:</p>
+      <p class="text-2xl font-arabic leading-loose text-right">جَزَاكَ اللَّهُ خَيْرًا</p>
+      <p><strong>Transliteration:</strong> Jazākallāhu khayran</p>
+      <p><strong>English meaning:</strong> May Allah reward you with goodness.</p>
+      <p>This is a beautiful way to acknowledge someone's kindness and make a prayer for them.</p>
+
+      <h3 id="correct-arabic-forms">Correct Arabic Forms for Male, Female and Multiple People</h3>
+      <p>Arabic pronouns change depending on whom you are addressing. Here are the commonly used forms:</p>
+      <div class="overflow-x-auto my-6">
+        <table>
+          <thead>
+            <tr>
+              <th>Person</th>
+              <th>Arabic</th>
+              <th>Transliteration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>One man</td>
+              <td dir="rtl" class="font-arabic text-lg">جَزَاكَ اللَّهُ خَيْرًا</td>
+              <td>Jazākallāhu khayran</td>
+            </tr>
+            <tr>
+              <td>One woman</td>
+              <td dir="rtl" class="font-arabic text-lg">جَزَاكِ اللَّهُ خَيْرًا</td>
+              <td>Jazākillāhu khayran</td>
+            </tr>
+            <tr>
+              <td>A group of people</td>
+              <td dir="rtl" class="font-arabic text-lg">جَزَاكُمُ اللَّهُ خَيْرًا</td>
+              <td>Jazākumullāhu khayran</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>These variations help you address someone correctly in Arabic. In everyday English writing, people often use the familiar spelling “JazakAllah Khair” for different recipients.</p>
+
+      <h2 id="jazakallah-khair-meaning-english">JazakAllah Khair Meaning in English</h2>
+      <p>In English, JazakAllah Khair means:</p>
+      <ul>
+        <li>May Allah reward you with goodness.</li>
+        <li>May Allah bless you for your kindness.</li>
+        <li>May Allah give you a good reward.</li>
+        <li>May Allah reward you for your help.</li>
+      </ul>
+      <p>The closest and most direct translation is “May Allah reward you with goodness.”</p>
+      <p>Muslims commonly use this expression after receiving help, advice, a gift, support, or any act of kindness.</p>
+
+      <h2 id="jazakallah-khair-meaning-urdu">JazakAllah Khair Meaning in Urdu</h2>
+      <div dir="rtl" class="text-right font-arabic leading-loose space-y-2 my-4">
+        <p>JazakAllah Khair کا اردو میں مطلب ہے:</p>
+        <p><strong>اللہ آپ کو بہترین جزا عطا فرمائے۔</strong></p>
+        <p>اس کا آسان مطلب ہے:</p>
+        <p><strong>اللہ آپ کو اس نیکی کے بدلے اچھا اجر عطا فرمائے۔</strong></p>
+        <p>مسلمان یہ الفاظ کسی کی مدد، مہربانی، تعاون یا اچھے کام پر شکریہ ادا کرنے کے لیے کہتے ہیں۔ اس جملے میں صرف شکریہ ادا نہیں کیا جاتا بلکہ دوسرے شخص کے لیے اللہ تعالیٰ سے اجر اور بھلائی کی دعا بھی کی جاتی ہے۔</p>
+      </div>
+
+      <h2 id="islamic-significance">Islamic Significance of Saying JazakAllah Khair</h2>
+      <p>Islam encourages Muslims to appreciate kindness, thank people, and make good supplications for one another.</p>
+      <p>The expression JazakAllah Khair reflects these values because it combines gratitude with a prayer for Allah's reward.</p>
+
+      <h3 id="quran-returning-kindness">What Does the Quran Teach About Returning Kindness?</h3>
+      <p>Allah says in the Quran:</p>
+      <p class="text-2xl font-arabic leading-loose text-right">هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ</p>
+      <p><strong>Transliteration:</strong> Hal jazā'ul-iḥsāni illal-iḥsān.</p>
+      <p><strong>Meaning:</strong> “Is the reward for good anything but good?” (Surah Ar-Rahman 55:60)</p>
+      <p>This verse teaches the beautiful principle of responding to goodness with goodness. Saying JazakAllah Khair is one way Muslims express appreciation and make a prayer for someone who has treated them kindly.</p>
+
+      <h3 id="quran-better-greeting">The Quran Teaches Us to Respond with a Better Greeting</h3>
+      <p>Allah also says:</p>
+      <p class="text-2xl font-arabic leading-loose text-right">وَإِذَا حُيِّيتُم بِتَحِيَّةٍ فَحَيُّوا بِأَحْسَنَ مِنْهَا أَوْ رُدُّوهَا</p>
+      <p><strong>Transliteration:</strong> Wa idhā ḥuyyītum bi-taḥiyyatin fa-ḥayyū bi-aḥsana minhā aw ruddūhā.</p>
+      <p><strong>Meaning:</strong> “And when you are greeted, respond with a better greeting or at least similarly.” (Surah An-Nisa 4:86)</p>
+      <p>This verse provides general guidance about returning greetings. It does not specifically mention JazakAllah Khair, but it supports the broader Islamic value of responding to others with kindness and good words.</p>
+
+      <h2 id="jazakallah-khair-in-hadith">Is JazakAllah Khair Mentioned in Hadith?</h2>
+      <p>Yes. The expression JazakAllah Khair is supported by a hadith narrated from the Prophet Muhammad صلى الله عليه وسلم.</p>
+      <p>Usamah ibn Zayd (may Allah be pleased with him) reported that the Messenger of Allah صلى الله عليه وسلم said:</p>
+      <p class="text-2xl font-arabic leading-loose text-right">مَنْ صُنِعَ إِلَيْهِ مَعْرُوفٌ فَقَالَ لِفَاعِلِهِ جَزَاكَ اللَّهُ خَيْرًا فَقَدْ أَبْلَغَ فِي الثَّنَاءِ</p>
+      <p><strong>Transliteration:</strong> Man ṣuniʿa ilayhi maʿrūfun fa-qāla li-fāʿilihi jazākallāhu khayran, faqad ablagha fith-thanā'.</p>
+      <p><strong>Meaning:</strong> “Whoever has a favour done for him and says to the one who did it, ‘May Allah reward you with good,’ has done enough in praising him.”</p>
+      <p><strong>Reference:</strong> Jami' at-Tirmidhi 2035. Graded Hasan (good) in the Darussalam edition.</p>
+      <p>This hadith highlights the value of saying JazakAllah Khair when someone does something good for you. Instead of relying only on your own ability to repay that person, you ask Allah, the Most Generous, to reward them.</p>
+
+      <h2 id="how-to-reply">How to Reply to JazakAllah Khair?</h2>
+      <p>When someone says JazakAllah Khair to you, you can respond with another kind supplication. There is no requirement to use one particular reply every time.</p>
+      <p>Here are some commonly used responses.</p>
+
+      <h3 id="reply-wa-iyyak">1. Wa Iyyak</h3>
+      <p><strong>Arabic:</strong> <span class="font-arabic text-xl">وَإِيَّاكَ</span></p>
+      <p><strong>Meaning:</strong> And you too.</p>
+      <p>This is a short response commonly used when replying to one man.</p>
+
+      <h3 id="reply-wa-iyyaki">2. Wa Iyyaki</h3>
+      <p><strong>Arabic:</strong> <span class="font-arabic text-xl">وَإِيَّاكِ</span></p>
+      <p><strong>Meaning:</strong> And you too.</p>
+      <p>This is the feminine form used when replying to one woman.</p>
+
+      <h3 id="reply-wa-iyyakum">3. Wa Iyyakum</h3>
+      <p><strong>Arabic:</strong> <span class="font-arabic text-xl">وَإِيَّاكُمْ</span></p>
+      <p><strong>Meaning:</strong> And you all too.</p>
+      <p>This form is commonly used when addressing a group.</p>
+
+      <h3 id="reply-ameen-wa-iyyak">4. Ameen, Wa Iyyak</h3>
+      <p><strong>Arabic:</strong> <span class="font-arabic text-xl">آمِينَ، وَإِيَّاكَ</span></p>
+      <p><strong>Meaning:</strong> Amen, and you too.</p>
+      <p>This response agrees with the supplication and returns the good wish.</p>
+
+      <h3 id="reply-wa-antum">5. Wa Antum Fa Jazakumullahu Khairan</h3>
+      <p><strong>Arabic:</strong> <span class="font-arabic text-xl">وَأَنْتُمْ فَجَزَاكُمُ اللَّهُ خَيْرًا</span></p>
+      <p><strong>Meaning:</strong> And may Allah reward you all with goodness too.</p>
+      <p>You can choose a response that is appropriate for the person and situation. These are useful expressions, not compulsory replies established for every occasion in the Sunnah.</p>
+
+      <h2 id="when-to-say-jazakallah-khair">When Should You Say JazakAllah Khair?</h2>
+      <p>You can say JazakAllah Khair whenever someone does something good for you. It is appropriate in everyday conversations and different situations.</p>
+      <p>Here are some examples:</p>
+      <ol>
+        <li>When someone helps you with your work.</li>
+        <li>When a friend gives you useful advice.</li>
+        <li>When someone teaches you something beneficial.</li>
+        <li>When a family member supports you.</li>
+        <li>When someone gives you a thoughtful gift.</li>
+        <li>When a person helps you during a difficult time.</li>
+        <li>When someone shares beneficial Islamic knowledge.</li>
+        <li>When a teacher guides you in your studies.</li>
+        <li>When someone makes a sincere dua for you.</li>
+        <li>When a person performs an act of kindness.</li>
+      </ol>
+      <p>You can use this expression in face-to-face conversations, text messages, emails, and social media messages.</p>
+
+      <h2 id="difference-jazakallah-barakallahu">Difference Between JazakAllah Khair and BarakAllahu Feek</h2>
+      <p>Both expressions are beautiful Islamic supplications, but their meanings are different.</p>
+      <div class="overflow-x-auto my-6">
+        <table>
+          <thead>
+            <tr>
+              <th>Expression</th>
+              <th>Arabic</th>
+              <th>Meaning</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>JazakAllah Khair</td>
+              <td dir="rtl" class="font-arabic text-lg">جَزَاكَ اللَّهُ خَيْرًا</td>
+              <td>May Allah reward you with goodness.</td>
+            </tr>
+            <tr>
+              <td>BarakAllahu Feek</td>
+              <td dir="rtl" class="font-arabic text-lg">بَارَكَ اللَّهُ فِيكَ</td>
+              <td>May Allah place blessings in you.</td>
+            </tr>
+            <tr>
+              <td>Allahumma Barik</td>
+              <td dir="rtl" class="font-arabic text-lg">اللَّهُمَّ بَارِكْ</td>
+              <td>O Allah, bless.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>JazakAllah Khair is commonly used to thank someone and ask Allah to reward them.</p>
+      <p>BarakAllahu Feek is a supplication asking Allah to bless someone.</p>
+      <p>Both express goodwill, appreciation, and sincere prayers for others.</p>
+
+      <h2 id="is-saying-jazakallah-khair-sunnah">Is Saying JazakAllah Khair Sunnah?</h2>
+      <p>The expression is supported by a narration from the Prophet Muhammad صلى الله عليه وسلم in Jami' at-Tirmidhi 2035.</p>
+      <p>The hadith teaches Muslims to say JazakAllah Khair when someone does them a favour. Therefore, using this expression to thank people and pray for their reward aligns with the Prophetic teaching.</p>
+      <p>However, Muslims should not believe that this exact expression must be said in every situation or that it is the only acceptable way to thank someone. Other sincere and appropriate words of gratitude are also good.</p>
+
+      <h2 id="conclusion">Conclusion</h2>
+      <p>JazakAllah Khair is more than a simple expression of thanks. It is a meaningful Islamic supplication (dua) that asks Allah to reward someone for their kindness and good actions. You can explore more about the importance and meaning of <b><a href="/dua/dua-meaning-in-islam">dua</a></b> in Islam.</p>
+      <p>The Prophet Muhammad صلى الله عليه وسلم taught Muslims the value of using these words when someone does them a favour, as mentioned in Jami' at-Tirmidhi 2035. By understanding its meaning, Arabic forms, and appropriate replies, we can use this beautiful expression more thoughtfully in everyday life.</p>
+      <p>May Allah reward everyone who does good with goodness and blessings. Ameen.</p>
+    `,
+    author: "AlMuslims Editorial Team",
+    authorImg: "/favicon.png",
+    authorRole: "Islamic Knowledge Team",
+    isVerified: true,
+    date: "2026-12-21",
+    displayDate: "December 21, 2026",
+    readTime: "7 min read",
+    level: "Beginner",
+    isFeatured: false,
+    topics: ["JazakAllah Khair", "Dua", "Gratitude", "Sunnah"],
+    tableOfContents: [
+      { title: "What Does JazakAllah Khair Mean?", id: "what-does-jazakallah-khair-mean" },
+      { title: "JazakAllah Khair in Arabic", id: "jazakallah-khair-in-arabic" },
+      { title: "Meaning in English", id: "jazakallah-khair-meaning-english" },
+      { title: "Meaning in Urdu", id: "jazakallah-khair-meaning-urdu" },
+      { title: "Islamic Significance", id: "islamic-significance" },
+      { title: "Mentioned in Hadith?", id: "jazakallah-khair-in-hadith" },
+      { title: "How to Reply to JazakAllah Khair?", id: "how-to-reply" },
+      { title: "When to Say JazakAllah Khair?", id: "when-to-say-jazakallah-khair" },
+      { title: "JazakAllah Khair vs BarakAllahu Feek", id: "difference-jazakallah-barakallahu" },
+      { title: "Is It Sunnah?", id: "is-saying-jazakallah-khair-sunnah" },
+      { title: "Conclusion", id: "conclusion" }
+    ],
+    faqs: [
+      {
+        q: "What is the meaning of JazakAllah Khair?",
+        a: "JazakAllah Khair means “May Allah reward you with goodness.” Muslims use it to thank someone and make a dua for them."
+      },
+      {
+        q: "What is JazakAllah Khair in Arabic?",
+        a: "It is written as جَزَاكَ اللَّهُ خَيْرًا and pronounced Jazākallāhu khayran."
+      },
+      {
+        q: "What does JazakAllah Khair mean in Urdu?",
+        a: "اس کا مطلب ہے: اللہ آپ کو بہترین جزا عطا فرمائے۔"
+      },
+      {
+        q: "How do you reply to JazakAllah Khair?",
+        a: "You can say Wa Iyyak to a man, Wa Iyyaki to a woman, or Wa Iyyakum to a group. These mean “And you too.”"
+      },
+      {
+        q: "Is JazakAllah Khair a dua?",
+        a: "Yes. It is a supplication asking Allah to reward someone with goodness for their kindness or help."
+      },
+      {
+        q: "Is JazakAllah Khair mentioned in the Quran?",
+        a: "The exact expression is not mentioned in the Quran. However, it is supported by a hadith in Jami' at-Tirmidhi 2035."
+      },
+      {
+        q: "What is the difference between JazakAllah and JazakAllah Khair?",
+        a: "JazakAllah means “May Allah reward you,” while JazakAllah Khair means “May Allah reward you with goodness.”"
+      }
+    ]
   }
 
 ];
