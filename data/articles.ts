@@ -2634,7 +2634,7 @@ export const articles: Article[] = [
     category: "Dua",
     categoryId: "dua",
     image: "/blogs/Dua/jazakallah-khair-meaning.webp",
-    noindex: true,
+    noindex: false,
     excerpt: "JazakAllah Khair is a commonly used Islamic expression of gratitude that means 'May Allah reward you with goodness.' Explore its meaning in English and Urdu, Arabic spelling, pronunciation, Sunnah reference, and correct replies.",
     content: `
       <p>JazakAllah Khair is a commonly used Islamic expression of gratitude. Muslims say it to thank someone while making a beautiful supplication, asking Allah to reward that person with goodness. Unlike an ordinary thank-you, this expression connects appreciation with a prayer for Allah's reward.</p>
