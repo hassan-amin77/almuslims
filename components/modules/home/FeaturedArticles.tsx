@@ -1,18 +1,21 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { HiArrowRight } from "react-icons/hi";
-import { articles, getArticleUrl } from "@/data/articles";
+import { articles as staticArticles, type Article, getArticleUrl } from "@/data/articles";
 
-// Sort by date descending to always show the newest articles first
-const sortedArticles = [...articles].sort(
-  (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
-);
+interface FeaturedArticlesProps {
+  articles?: Article[];
+}
 
-const featuredArticle = sortedArticles[0];
-const sideArticles = sortedArticles.slice(1, 4);
+export default function FeaturedArticles({ articles: propArticles }: FeaturedArticlesProps) {
+  const sourceArticles = propArticles && propArticles.length > 0 ? propArticles : staticArticles;
+  const sortedArticles = [...sourceArticles].sort(
+    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+  );
 
-export default function FeaturedArticles() {
+  const featuredArticle = sortedArticles[0];
+  const sideArticles = sortedArticles.slice(1, 4);
+
   if (sortedArticles.length === 0) return null;
 
   return (

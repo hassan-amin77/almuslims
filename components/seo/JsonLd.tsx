@@ -161,3 +161,91 @@ export function ArticleJsonLd({
     />
   );
 }
+
+// BlogPosting JSON-LD
+export function BlogPostingJsonLd({
+  title,
+  excerpt,
+  image,
+  datePublished,
+  dateModified,
+  author,
+  url,
+  category,
+}: {
+  title: string;
+  excerpt: string;
+  image: string;
+  datePublished: string;
+  dateModified?: string;
+  author: string;
+  url: string;
+  category: string;
+}) {
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://almuslims.com";
+  const absoluteImage = image.startsWith("http") ? image : `${baseUrl}${image}`;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: title,
+    description: excerpt,
+    image: absoluteImage,
+    datePublished,
+    dateModified: dateModified || datePublished,
+    author: {
+      "@type": "Person",
+      name: author,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "AlMuslims",
+      logo: {
+        "@type": "ImageObject",
+        url: `${baseUrl}/logo.png`,
+      },
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url,
+    },
+    articleSection: category,
+    inLanguage: "en",
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}
+
+// FAQPage JSON-LD
+export function FAQPageJsonLd({
+  faqs,
+}: {
+  faqs: Array<{ q: string; a: string }>;
+}) {
+  if (!faqs || faqs.length === 0) return null;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}

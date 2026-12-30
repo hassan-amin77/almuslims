@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { articles, getArticleUrl } from "@/data/articles";
+import { articles as staticArticles, Article, getArticleUrl } from "@/data/articles";
 import { FaSearch, FaTimes, FaBook, FaParagraph, FaHistory, FaStar } from "react-icons/fa";
 import { motion, AnimatePresence } from "framer-motion";
 import { getSurahSlug } from "@/lib/quran";
@@ -41,6 +41,16 @@ export default function GlobalSearch() {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<SearchResultItem[]>([]);
+  const [searchableArticles, setSearchableArticles] = useState<
+    Array<{ title: string; excerpt: string; category: string; url: string }>
+  >(() =>
+    staticArticles.map((a) => ({
+      title: a.title,
+      excerpt: a.excerpt,
+      category: a.category,
+      url: getArticleUrl(a),
+    }))
+  );
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -71,6 +81,22 @@ export default function GlobalSearch() {
   }, []);
 
   useEffect(() => {
+    if (!isOpen) return;
+    let active = true;
+    fetch("/api/posts")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (active && data && Array.isArray(data.articles)) {
+          setSearchableArticles(data.articles);
+        }
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, [isOpen]);
+
+  useEffect(() => {
     if (!query.trim()) {
       setResults([]);
       return;
@@ -91,7 +117,7 @@ export default function GlobalSearch() {
       }
     });
 
-    articles.forEach((art) => {
+    searchableArticles.forEach((art) => {
       if (
         art.title.toLowerCase().includes(term) ||
         art.excerpt.toLowerCase().includes(term) ||
@@ -100,7 +126,7 @@ export default function GlobalSearch() {
         matches.push({
           title: art.title,
           category: "Articles",
-          link: getArticleUrl(art),
+          link: art.url,
           description: art.excerpt,
         });
       }
@@ -131,7 +157,7 @@ export default function GlobalSearch() {
     });
 
     setResults(matches.slice(0, 8)); // Limit to top 8 matches
-  }, [query]);
+  }, [query, searchableArticles]);
 
   const closeSearch = () => {
     setIsOpen(false);

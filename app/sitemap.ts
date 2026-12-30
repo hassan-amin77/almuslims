@@ -1,8 +1,12 @@
 import { MetadataRoute } from "next";
-import { articles, getArticleUrl } from "@/data/articles";
+import { getArticleUrl } from "@/data/articles";
+import { getPublicCombinedArticles } from "@/lib/blog-service";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://almuslims.com";
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://almuslims.com";
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${baseUrl}` },
@@ -18,7 +22,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/terms-and-conditions/` },
   ];
 
-  const articleRoutes: MetadataRoute.Sitemap = articles
+  const allArticles = await getPublicCombinedArticles();
+
+  const articleRoutes: MetadataRoute.Sitemap = allArticles
     .filter((article) => !article.noindex)
     .map((article) => {
       const articlePath = getArticleUrl(article).replace(/\/$/, "");
@@ -29,4 +35,3 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticRoutes, ...articleRoutes];
 }
-

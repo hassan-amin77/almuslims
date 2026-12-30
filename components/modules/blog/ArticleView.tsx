@@ -12,14 +12,21 @@ import ArticleContent from "./ArticleContent";
 
 interface ArticleViewProps {
   article: Article;
+  relatedArticles?: Article[];
+  isPreview?: boolean;
 }
 
-export default function ArticleView({ article }: ArticleViewProps) {
+export default function ArticleView({
+  article,
+  relatedArticles: relatedArticlesProp,
+  isPreview = false,
+}: ArticleViewProps) {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
   const [faqQuery, setFaqQuery] = useState("");
 
   // Update page title and meta description dynamically
   useEffect(() => {
+    if (isPreview) return;
     if (typeof document !== "undefined") {
       const titleToSet = article.metaTitle || article.title;
       document.title = titleToSet;
@@ -34,7 +41,7 @@ export default function ArticleView({ article }: ArticleViewProps) {
         metaDesc.setAttribute('content', article.metaDescription);
       }
     }
-  }, [article]);
+  }, [article, isPreview]);
 
   // Filter FAQs if query entered
   const filteredFaqs = useMemo(() => {
@@ -48,6 +55,10 @@ export default function ArticleView({ article }: ArticleViewProps) {
 
   // Find related articles (same category)
   const finalRelatedArticles = useMemo(() => {
+    if (relatedArticlesProp && relatedArticlesProp.length > 0) {
+      return relatedArticlesProp;
+    }
+
     const primaryRelated = articles
       .filter(a => a.id !== article.id)
       .filter(a => a.categoryId === article.categoryId);
@@ -59,7 +70,7 @@ export default function ArticleView({ article }: ArticleViewProps) {
     const ids = new Set(primaryRelated.map(a => a.id));
     const extras = articles.filter(a => a.id !== article.id && !ids.has(a.id));
     return [...primaryRelated, ...extras].slice(0, 3);
-  }, [article]);
+  }, [article, relatedArticlesProp]);
 
   const toggleFaq = (index: number) => {
     setOpenFaqIndex(openFaqIndex === index ? null : index);

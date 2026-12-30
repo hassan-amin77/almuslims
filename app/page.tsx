@@ -7,6 +7,10 @@ import DuaCard from "@/components/modules/home/DuaCard";
 import WordOfTheDayCard from "@/components/modules/home/WordOfTheDay";
 import CategoriesGrid from "@/components/modules/home/CategoriesGrid";
 import FeaturedArticles from "@/components/modules/home/FeaturedArticles";
+import { getPublicCombinedArticles } from "@/lib/blog-service";
+
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 export const metadata: Metadata = {
   title: "Quran, Duas, Seerah & Islamic Knowledge | AlMuslims",
@@ -14,7 +18,9 @@ export const metadata: Metadata = {
     "Discover the Quran, Names of Allah, Seerah, authentic Duas, and meaningful Islamic knowledge designed to help you learn, reflect, and strengthen your faith.",
 };
 
-export default function Home() {
+export default async function Home() {
+  const allArticles = await getPublicCombinedArticles();
+
   return (
     <>
       <link rel="canonical" href="https://almuslims.com" />
@@ -38,7 +44,7 @@ export default function Home() {
       <StatsBar />
       <IslamicCalendar />
       <CategoriesGrid />
-      <FeaturedArticles />
+      <FeaturedArticles articles={allArticles} />
     </>
   );
 }

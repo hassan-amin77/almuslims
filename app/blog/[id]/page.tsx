@@ -1,5 +1,9 @@
 import { redirect } from "next/navigation";
-import { articles, getArticleUrl } from "@/data/articles";
+import { getArticleUrl } from "@/data/articles";
+import { getPublicArticleBySlug } from "@/lib/blog-service";
+
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -7,10 +11,7 @@ interface PageProps {
 
 export default async function ArticleDetailRedirect({ params }: PageProps) {
   const { id } = await params;
-
-  const article = articles.find(
-    (a) => a.slug === id || String(a.id) === String(id)
-  );
+  const article = await getPublicArticleBySlug(id);
 
   if (article) {
     redirect(getArticleUrl(article));

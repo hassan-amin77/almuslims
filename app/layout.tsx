@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import StickyHeader from "@/components/layout/StickyHeader";
-import Footer from "@/components/layout/Footer";
-import GlobalSearch from "@/components/layout/GlobalSearch";
+import AppChrome from "@/components/layout/AppChrome";
 import { OrganizationAndWebsiteJsonLd } from "@/components/seo/JsonLd";
 
 export const viewport: Viewport = {
@@ -78,12 +76,7 @@ export default function RootLayout({
         <link rel="help" href="/llms.txt" type="text/markdown" title="LLM Site Summary" />
       </head>
       <body suppressHydrationWarning className="flex flex-col min-h-screen">
-        <StickyHeader />
-        <main className="flex-1 w-full pt-[124px] md:pt-[110px]">
-          {children}
-        </main>
-        <Footer />
-        <GlobalSearch />
+        <AppChrome>{children}</AppChrome>
       </body>
     </html>
   );
