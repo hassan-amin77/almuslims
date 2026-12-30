@@ -16,6 +16,53 @@ const ALLOWED_MIME_TO_EXT: Record<string, string> = {
   "image/avif": "avif",
 };
 
+function verifyImageMagicBytes(buffer: Buffer, mimeType: string): boolean {
+  if (buffer.length < 12) return false;
+
+  switch (mimeType) {
+    case "image/jpeg":
+      return buffer[0] === 0xff && buffer[1] === 0xd8 && buffer[2] === 0xff;
+    case "image/png":
+      return (
+        buffer[0] === 0x89 &&
+        buffer[1] === 0x50 &&
+        buffer[2] === 0x4e &&
+        buffer[3] === 0x47 &&
+        buffer[4] === 0x0d &&
+        buffer[5] === 0x0a &&
+        buffer[6] === 0x1a &&
+        buffer[7] === 0x0a
+      );
+    case "image/gif": {
+      const header = buffer.subarray(0, 6).toString("ascii");
+      return header === "GIF87a" || header === "GIF89a";
+    }
+    case "image/webp":
+      return (
+        buffer.subarray(0, 4).toString("ascii") === "RIFF" &&
+        buffer.subarray(8, 12).toString("ascii") === "WEBP"
+      );
+    case "image/avif":
+      return buffer.subarray(4, 8).toString("ascii") === "ftyp";
+    case "image/svg+xml": {
+      const text = buffer.toString("utf8");
+      return /<svg[\s>]/i.test(text);
+    }
+    default:
+      return false;
+  }
+}
+
+function sanitizeSvgBuffer(buffer: Buffer): Buffer {
+  let svg = buffer.toString("utf8");
+  svg = svg
+    .replace(/<script[\s\S]*?<\/script>/gi, "")
+    .replace(/<foreignObject[\s\S]*?<\/foreignObject>/gi, "")
+    .replace(/\son[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, "")
+    .replace(/(?:href|xlink:href)\s*=\s*(?:"\s*(?:javascript|vbscript|data:text\/html)[^"]*"|'\s*(?:javascript|vbscript|data:text\/html)[^']*')/gi, "");
+  return Buffer.from(svg, "utf8");
+}
+
 export async function POST(request: Request) {
   const session = await verifyAdminRequest(request);
   if (!session) {
@@ -30,9 +77,9 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "No image file provided." }, { status: 400 });
     }
 
-    if (file.size > MAX_FILE_SIZE_BYTES) {
+    if (file.size === 0 || file.size > MAX_FILE_SIZE_BYTES) {
       return NextResponse.json(
-        { error: "File size exceeds the 4.5 MB limit." },
+        { error: "File size must be between 1 byte and 4.5 MB." },
         { status: 400 }
       );
     }
@@ -49,7 +96,18 @@ export async function POST(request: Request) {
     const cleanBase = slugify(rawName) || "blog-image";
     const publicId = `${cleanBase}-${Date.now()}`;
     const arrayBuffer = await file.arrayBuffer();
-    const buffer = Buffer.from(arrayBuffer);
+    let buffer: Buffer = Buffer.from(arrayBuffer);
+
+    if (!verifyImageMagicBytes(buffer, file.type)) {
+      return NextResponse.json(
+        { error: "File content does not match declared image format." },
+        { status: 400 }
+      );
+    }
+
+    if (file.type === "image/svg+xml") {
+      buffer = sanitizeSvgBuffer(buffer);
+    }
 
     if (isCloudinaryConfigured()) {
       const uploaded = await uploadImageToCloudinary(buffer, publicId);

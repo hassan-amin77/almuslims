@@ -24,12 +24,21 @@ export async function POST(request: Request) {
   }
 
   try {
-    const body = await request.json();
+    const body = await request.json().catch(() => null);
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return NextResponse.json({ error: "Invalid request payload." }, { status: 400 });
+    }
+
     const post = await createPost(body);
     return NextResponse.json({ post }, { status: 201 });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "Failed to create post.";
-    const status = message.includes("exists") || message.includes("required") ? 400 : 500;
-    return NextResponse.json({ error: message }, { status });
+    console.error("POST /api/admin/posts error:", error);
+    const rawMsg = error instanceof Error ? error.message : "";
+    const isValidation =
+      rawMsg.includes("exists") || rawMsg.includes("required") || rawMsg.includes("valid");
+    return NextResponse.json(
+      { error: isValidation ? rawMsg : "Failed to create post." },
+      { status: isValidation ? 400 : 500 }
+    );
   }
 }

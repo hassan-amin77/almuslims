@@ -37,6 +37,11 @@ export function normalizeLinkHref(href: string): {
     return { href: trimmed, isInternal: true };
   }
 
+  // Block dangerous script/data schemes
+  if (/^(javascript|vbscript|data):/i.test(trimmed)) {
+    return { href: "#", isInternal: true };
+  }
+
   if (trimmed.startsWith("mailto:") || trimmed.startsWith("tel:")) {
     return { href: trimmed, isInternal: false };
   }

@@ -11,7 +11,7 @@ import {
   normalizeBlogCategory,
   slugify,
 } from "@/lib/blog-types";
-import { normalizeInternalLinksInHtml } from "@/lib/blog-links";
+import { sanitizeBlogHtml } from "@/lib/blog-html";
 import { articles as staticArticles, type Article, getArticleCategoryPath } from "@/data/articles";
 
 const LOCAL_POSTS_PATH = path.join(process.cwd(), "data", "posts.json");
@@ -70,7 +70,7 @@ function sanitizeTags(tags: unknown): string[] {
 
 function normalizePostRecord(raw: MongoBlogDoc): BlogPost {
   const { category, categoryId } = normalizeBlogCategory(raw.categoryId || raw.category);
-  const htmlContent = normalizeInternalLinksInHtml(raw.htmlContent || raw.content || "");
+  const htmlContent = sanitizeBlogHtml(raw.htmlContent || raw.content || "");
   const readMinutes = raw.readMinutes || calculateReadTime(htmlContent);
 
   return {
@@ -203,40 +203,57 @@ export interface PostInput {
   faqs?: BlogFAQ[];
 }
 
+function asCleanString(value: unknown, maxLen = 5000): string {
+  if (typeof value !== "string") return "";
+  return value.trim().slice(0, maxLen);
+}
+
 function buildPostDocument(input: PostInput): Omit<BlogPost, "id"> {
-  const title = (input.title || "").trim();
+  const title = asCleanString(input.title, 300);
   if (!title) {
     throw new Error("Title is required.");
   }
 
-  const slug = slugify(input.slug?.trim() || title);
-  if (!slug) {
+  const slug = slugify(asCleanString(input.slug, 200) || title);
+  if (!slug || !/^[a-z0-9-]+$/.test(slug)) {
     throw new Error("A valid slug is required.");
   }
 
-  const { category, categoryId } = normalizeBlogCategory(input.category);
-  const rawHtml = input.htmlContent ?? input.content ?? "";
-  const htmlContent = normalizeInternalLinksInHtml(rawHtml);
+  const { category, categoryId } = normalizeBlogCategory(asCleanString(input.category, 50));
+  const rawHtml =
+    typeof input.htmlContent === "string"
+      ? input.htmlContent
+      : typeof input.content === "string"
+        ? input.content
+        : "";
+  const htmlContent = sanitizeBlogHtml(rawHtml);
   const readMinutes = calculateReadTime(htmlContent);
   const nowIso = new Date().toISOString();
-  const date = (input.date || nowIso.slice(0, 10)).trim();
+  const rawDate = asCleanString(input.date, 20);
+  const date = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : nowIso.slice(0, 10);
+  const excerpt = asCleanString(input.excerpt, 1000);
+  const rawFeatureImage = asCleanString(input.featureImage, 1000);
+  const featureImage =
+    rawFeatureImage && !/^\s*(javascript|vbscript|data:text\/html)/i.test(rawFeatureImage)
+      ? rawFeatureImage
+      : "/assets/categories-hero.webp";
 
   return {
     slug,
     title,
-    excerpt: (input.excerpt || "").trim(),
+    excerpt,
     date,
     status: input.status === "draft" ? "draft" : "published",
     noindex: Boolean(input.noindex),
     readMinutes,
-    featureImage: (input.featureImage || "/assets/categories-hero.webp").trim(),
-    author: (input.author || "AlMuslims Editorial Team").trim(),
+    featureImage,
+    author: asCleanString(input.author, 150) || "AlMuslims Editorial Team",
     category,
     categoryId,
     tags: sanitizeTags(input.tags),
-    metaTitle: (input.metaTitle || title).trim(),
-    metaDescription: (input.metaDescription || input.excerpt || "").trim(),
-    focusKeyword: (input.focusKeyword || "").trim(),
+    metaTitle: asCleanString(input.metaTitle, 300) || title,
+    metaDescription: asCleanString(input.metaDescription, 500) || excerpt,
+    focusKeyword: asCleanString(input.focusKeyword, 150),
     content: htmlContent,
     htmlContent,
     faqs: sanitizeFaqs(input.faqs),

@@ -36,7 +36,12 @@ export function verifyAdminCredentials(username: string, password: string): bool
   const expectedUser = process.env.ADMIN_USERNAME;
   const expectedPass = process.env.ADMIN_PASSWORD;
 
-  if (!expectedUser || !expectedPass) {
+  if (
+    !expectedUser ||
+    !expectedPass ||
+    typeof username !== "string" ||
+    typeof password !== "string"
+  ) {
     return false;
   }
 
@@ -106,6 +111,12 @@ export async function verifyAdminToken(token: string | undefined | null): Promis
   if (!header || !encodedPayload || !encodedSig) return null;
 
   try {
+    const headerJson = new TextDecoder().decode(base64UrlDecode(header));
+    const parsedHeader = JSON.parse(headerJson) as { alg?: string; typ?: string };
+    if (parsedHeader.alg !== "HS256" || parsedHeader.typ !== "JWT") {
+      return null;
+    }
+
     const key = await importHmacKey(getJwtSecret());
     const sigBytes = base64UrlDecode(encodedSig);
     const valid = await globalThis.crypto.subtle.verify(
@@ -134,6 +145,11 @@ export async function verifyAdminRequest(request: NextRequest | Request): Promis
     .split(";")
     .map((c) => c.trim())
     .find((c) => c.startsWith(`${ADMIN_COOKIE_NAME}=`));
-  const token = match ? decodeURIComponent(match.slice(ADMIN_COOKIE_NAME.length + 1)) : null;
-  return verifyAdminToken(token);
+  if (!match) return null;
+  try {
+    const token = decodeURIComponent(match.slice(ADMIN_COOKIE_NAME.length + 1));
+    return verifyAdminToken(token);
+  } catch {
+    return null;
+  }
 }

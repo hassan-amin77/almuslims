@@ -8,6 +8,37 @@ export interface GeneratedTocItem {
   level: 2 | 3;
 }
 
+const DANGEROUS_TAGS = "script, iframe, object, embed, form, input, button, textarea, select, base, meta, link, style";
+
+export function sanitizeBlogHtml(html: string): string {
+  if (!html || !html.trim()) return "";
+  const $ = cheerio.load(html, null, false);
+
+  $(DANGEROUS_TAGS).remove();
+
+  $("*").each((_, el) => {
+    const attribs = (el as { attribs?: Record<string, string> }).attribs;
+    if (!attribs) return;
+    const $el = $(el);
+
+    for (const [attrName, attrValue] of Object.entries(attribs)) {
+      const lowerName = attrName.toLowerCase();
+      if (lowerName.startsWith("on") || lowerName === "srcdoc") {
+        $el.removeAttr(attrName);
+        continue;
+      }
+      if (
+        (lowerName === "href" || lowerName === "src" || lowerName === "xlink:href") &&
+        /^\s*(javascript|vbscript|data:text\/html)/i.test(attrValue || "")
+      ) {
+        $el.removeAttr(attrName);
+      }
+    }
+  });
+
+  return normalizeInternalLinksInHtml($.html());
+}
+
 export function processArticleHtml(html: string): {
   html: string;
   toc: GeneratedTocItem[];
@@ -16,8 +47,8 @@ export function processArticleHtml(html: string): {
     return { html: "", toc: [] };
   }
 
-  const linkNormalized = normalizeInternalLinksInHtml(html);
-  const $ = cheerio.load(linkNormalized, null, false);
+  const sanitized = sanitizeBlogHtml(html);
+  const $ = cheerio.load(sanitized, null, false);
   const usedIds = new Set<string>();
   const toc: GeneratedTocItem[] = [];
 
