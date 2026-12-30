@@ -124,43 +124,50 @@ async function fetchAllPostsFromStore(): Promise<BlogPost[]> {
     return cache.allPosts;
   }
 
-  let posts: BlogPost[];
+  let posts: BlogPost[] = [];
+  let shouldCache = true;
   if (isMongoConfigured()) {
-    const col = await getBlogPostsCollection<MongoBlogDoc>();
-    const docs = await col
-      .find({})
-      .sort({ date: -1, updatedAt: -1, _id: -1 })
-      .toArray();
+    try {
+      const col = await getBlogPostsCollection<MongoBlogDoc>();
+      const docs = await col
+        .find({})
+        .sort({ date: -1, updatedAt: -1, _id: -1 })
+        .toArray();
 
-    // If MongoDB is empty, seed from local data/posts.json if any exist
-    if (docs.length === 0) {
-      const localSeed = await readLocalPosts();
-      if (localSeed.length > 0) {
-        await col.insertMany(
-          localSeed.map((item) => {
-            const copy: Partial<BlogPost> = { ...item };
-            delete copy.id;
-            return copy as MongoBlogDoc;
-          }),
-          { ordered: false }
-        ).catch(() => undefined);
-        const reseeded = await col
-          .find({})
-          .sort({ date: -1, updatedAt: -1, _id: -1 })
-          .toArray();
-        posts = reseeded.map(normalizePostRecord);
+      // If MongoDB is empty, seed from local data/posts.json if any exist
+      if (docs.length === 0) {
+        const localSeed = await readLocalPosts();
+        if (localSeed.length > 0) {
+          await col.insertMany(
+            localSeed.map((item) => {
+              const copy: Partial<BlogPost> = { ...item };
+              delete copy.id;
+              return copy as MongoBlogDoc;
+            }),
+            { ordered: false }
+          ).catch(() => undefined);
+          const reseeded = await col
+            .find({})
+            .sort({ date: -1, updatedAt: -1, _id: -1 })
+            .toArray();
+          posts = reseeded.map(normalizePostRecord);
+        }
       } else {
-        posts = [];
+        posts = docs.map(normalizePostRecord);
       }
-    } else {
-      posts = docs.map(normalizePostRecord);
+    } catch (error) {
+      shouldCache = false;
+      console.error("MongoDB read failed, falling back to local posts:", error);
+      posts = await readLocalPosts();
     }
   } else {
     posts = await readLocalPosts();
   }
 
-  cache.allPosts = posts;
-  cache.expiresAt = now + CACHE_TTL_MS;
+  if (shouldCache) {
+    cache.allPosts = posts;
+    cache.expiresAt = now + CACHE_TTL_MS;
+  }
   return posts;
 }
 

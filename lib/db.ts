@@ -16,8 +16,14 @@ export async function getMongoClient(): Promise<MongoClient> {
   }
 
   if (!globalForMongo._mongoClientPromise) {
-    const client = new MongoClient(uri);
-    globalForMongo._mongoClientPromise = client.connect();
+    const client = new MongoClient(uri, {
+      serverSelectionTimeoutMS: 5000,
+      connectTimeoutMS: 5000,
+    });
+    globalForMongo._mongoClientPromise = client.connect().catch((err) => {
+      globalForMongo._mongoClientPromise = undefined;
+      throw err;
+    });
   }
 
   return globalForMongo._mongoClientPromise;
