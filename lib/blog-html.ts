@@ -16,6 +16,17 @@ export function sanitizeBlogHtml(html: string): string {
 
   $(DANGEROUS_TAGS).remove();
 
+  // Unwrap invalid <b>/<strong> wrappers around block elements (e.g. Google Docs paste artifact)
+  $("b, strong").each((_, el) => {
+    const $el = $(el);
+    if (
+      $el.find("p, h1, h2, h3, h4, h5, h6, ul, ol, li, blockquote, table, hr, div")
+        .length > 0
+    ) {
+      $el.replaceWith($el.contents());
+    }
+  });
+
   $("*").each((_, el) => {
     const attribs = (el as { attribs?: Record<string, string> }).attribs;
     if (!attribs) return;
